@@ -42,13 +42,13 @@ window only hides it; press `%` in the drawing window to bring it back.
 
 ### Linux
 
-Needs Tk 8.6 and an X11 (or XWayland) desktop session.
+Needs Tk 8.6, Cairo and an X11 (or XWayland) desktop session.
 
 ```bash
-# 1. Install Tk 8.6 (pick your distribution)
-sudo apt install tk8.6            # Debian, Ubuntu
-sudo dnf install tk               # Fedora
-sudo pacman -S tk                 # Arch
+# 1. Install Tk 8.6 and Cairo (pick your distribution)
+sudo apt install tk8.6 libcairo2   # Debian, Ubuntu
+sudo dnf install tk cairo          # Fedora
+sudo pacman -S tk cairo            # Arch
 
 # 2. Download XCircuit-<version>-linux-x86_64.tar.gz, then extract it
 tar xzf XCircuit-3.11.02-linux-x86_64.tar.gz

@@ -2,3 +2,6 @@ _work/
 dist/
 __pycache__/
 *.pyc
+xcircuit-*-linux/
+XCircuit-*.tar.gz
+XCircuit-*.zip
