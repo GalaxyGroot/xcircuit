@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     XCSans
+file:     xcsans.lps
+family:   XCSans
+weight:   normal
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::space X01::exclam X01::nullchar X01::nullchar 
+X01::dollar X01::percent X01::ampersand X01::nullchar X01::nullchar X01::nullchar 
+X01::asterisk X01::plus X01::comma X01::minus X01::period X01::slash 
+X01::zero X01::one X01::two X01::three X01::four X01::five 
+X01::six X01::seven X01::eight X01::nine X01::colon X01::nullchar 
+X01::less X01::equal X01::nullchar X01::question X01::at X01::A 
+X01::B X01::C X01::D X01::E X01::F X01::G 
+X01::H X01::I X01::J X01::K X01::L X01::M 
+X01::N X01::O X01::P X01::Q X01::R X01::S 
+X01::T X01::U X01::V X01::W X01::X X01::Y 
+X01::Z X01::nullchar X01::backslash X01::nullchar X01::nullchar X01::underscore 
+X01::nullchar X01::a X01::b X01::c X01::d X01::e 
+X01::f X01::g X01::h X01::i X01::j X01::k 
+X01::l X01::m X01::n X01::o X01::p X01::q 
+X01::r X01::s X01::t X01::u X01::v X01::w 
+X01::x X01::y X01::z X01::nullchar X01::nullchar X01::nullchar 
+X01::tilde X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::cent X01::nullchar X01::nullchar X01::yen X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::fi X01::fl X01::nullchar X01::minus X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::bullet X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::grave X01::acute X01::nullchar X01::nullchar X01::bar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::cedilla 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::emdash X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::nullchar X01::nullchar X01::AE X01::nullchar X01::ordfem 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar X01::Lslash X01::Oslash 
+X01::OE X01::ordmasc X01::nullchar X01::nullchar X01::nullchar X01::nullchar 
+X01::nullchar X01::ae X01::nullchar X01::nullchar X01::nullchar X01::onesup 
+X01::nullchar X01::nullchar X01::lslash X01::osl X01::oe X01::sset 
+X01::nullchar X01::nullchar X01::nullchar X01::nullchar 

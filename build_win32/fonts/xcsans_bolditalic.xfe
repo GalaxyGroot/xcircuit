@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     XCSans-BoldItalic
+file:     xcsans_bolditalic.lps
+family:   XCSans
+weight:   bold
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::space X04::exclam X04::nullchar X04::nullchar 
+X04::dollar X04::percent X04::ampersand X04::nullchar X04::nullchar X04::nullchar 
+X04::asterisk X04::plus X04::comma X04::minus X04::period X04::slash 
+X04::zero X04::one X04::two X04::three X04::four X04::five 
+X04::six X04::seven X04::eight X04::nine X04::colon X04::nullchar 
+X04::less X04::equal X04::nullchar X04::question X04::at X04::A 
+X04::B X04::C X04::D X04::E X04::F X04::G 
+X04::H X04::I X04::J X04::K X04::L X04::M 
+X04::N X04::O X04::P X04::Q X04::R X04::S 
+X04::T X04::U X04::V X04::W X04::X X04::Y 
+X04::Z X04::nullchar X04::backslash X04::nullchar X04::nullchar X04::underscore 
+X04::nullchar X04::a X04::b X04::c X04::d X04::e 
+X04::f X04::g X04::h X04::i X04::j X04::k 
+X04::l X04::m X04::n X04::o X04::p X04::q 
+X04::r X04::s X04::t X04::u X04::v X04::w 
+X04::x X04::y X04::z X04::nullchar X04::nullchar X04::nullchar 
+X04::tilde X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::cent X04::nullchar X04::nullchar X04::yen X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::fi X04::fl X04::nullchar X04::minus X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::bullet X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::grave X04::acute X04::nullchar X04::nullchar X04::bar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::cedilla 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::emdash X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::nullchar X04::nullchar X04::AE X04::nullchar X04::ordfem 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar X04::Lslash X04::Oslash 
+X04::OE X04::ordmasc X04::nullchar X04::nullchar X04::nullchar X04::nullchar 
+X04::nullchar X04::ae X04::nullchar X04::nullchar X04::nullchar X04::onesup 
+X04::nullchar X04::nullchar X04::lslash X04::osl X04::oe X04::sset 
+X04::nullchar X04::nullchar X04::nullchar X04::nullchar 

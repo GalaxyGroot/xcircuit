@@ -1,0 +1,2216 @@
+%! PostScript set of library objects for XCircuit
+%  Library name is: X15
+%  Version: 2.0
+%
+%
+
+% XCircuitLib library built-in objects
+/X15::nullchar {
+% 0 0 24 32 bbox
+begingate
+0  1.00 0 0 0 32 24 32 24 0 4 polygon
+endgate
+} def
+
+/X15::space {
+% 0 0 113 260 bbox
+begingate
+endgate
+} def
+
+/X15::exclam {
+% 0 0 143 260 bbox
+begingate
+79 260 beginpath
+114 260 92 146 76 84 48 84 57 146 79 260 6 polyc
+248 1.00 endpath
+37 44 beginpath
+72 44 64 0 28 0 37 44 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::dollar {
+% 0 -53 227 324 bbox
+begingate
+203 220 beginpath
+197 188 1 polyc
+187 194 177 198 168 201 curveto
+158 204 149 205 139 205 curveto
+125 131 108 134 122 205 3 polyc
+107 204 95 199 86 192 curveto
+77 184 73 175 73 163 curveto
+73 155 76 149 81 144 curveto
+87 140 96 136 108 134 curveto
+125 131 1 polyc
+146 128 163 121 174 111 curveto
+185 101 191 88 191 72 curveto
+191 52 182 35 166 22 curveto
+149 9 127 1 99 0 curveto
+89 -52 72 -52 82 0 3 polyc
+69 0 56 2 44 5 curveto
+32 7 21 11 12 16 curveto
+18 48 1 polyc
+28 41 40 35 51 31 curveto
+63 27 75 25 87 25 curveto
+102 104 119 101 104 25 3 polyc
+121 26 133 30 143 38 curveto
+152 45 157 55 157 67 curveto
+157 76 154 84 148 89 curveto
+142 95 132 98 119 101 curveto
+102 104 1 polyc
+80 108 64 115 55 123 curveto
+45 132 40 144 40 158 curveto
+40 178 48 194 63 207 curveto
+79 221 100 228 127 230 curveto
+135 271 152 271 145 230 3 polyc
+155 230 165 229 175 227 curveto
+185 225 194 223 203 220 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::percent {
+% 0 -6 339 270 bbox
+begingate
+84 123 beginpath
+68 123 55 128 46 139 curveto
+37 149 32 163 32 180 curveto
+32 205 39 226 53 241 curveto
+66 257 84 265 105 265 curveto
+102 243 1 polyc
+89 243 79 237 71 226 curveto
+64 214 60 199 60 179 curveto
+60 168 63 160 67 154 curveto
+72 148 79 145 87 145 curveto
+100 145 110 151 117 162 curveto
+125 173 129 187 129 206 curveto
+129 218 126 227 122 233 curveto
+117 240 111 243 102 243 curveto
+105 265 1 polyc
+121 265 133 260 143 249 curveto
+152 239 157 225 157 207 curveto
+157 182 150 162 136 146 curveto
+123 131 105 123 84 123 curveto
+248 1.00 endpath
+234 -5 beginpath
+218 -5 206 0 196 10 curveto
+187 21 183 35 183 52 curveto
+183 77 189 98 203 113 curveto
+216 129 234 137 255 137 curveto
+252 115 1 polyc
+239 115 229 109 221 98 curveto
+214 86 210 71 210 51 curveto
+210 40 213 32 217 26 curveto
+222 20 229 17 238 17 curveto
+250 17 260 23 267 34 curveto
+275 45 278 59 278 78 curveto
+278 90 276 99 272 106 curveto
+267 112 261 115 252 115 curveto
+255 137 1 polyc
+271 137 284 131 293 121 curveto
+302 111 306 97 306 79 curveto
+306 54 300 34 286 18 curveto
+273 3 255 -5 234 -5 curveto
+248 1.00 endpath
+293 265 beginpath
+78 -5 50 -5 265 265 293 265 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::ampersand {
+% 0 -6 278 270 bbox
+begingate
+262 139 beginpath
+257 121 250 104 242 89 curveto
+233 73 223 60 211 47 curveto
+247 0 204 0 185 24 3 polyc
+173 15 160 7 145 2 curveto
+131 -3 116 -5 101 -5 curveto
+75 -5 55 1 40 14 curveto
+24 27 17 43 17 64 curveto
+17 82 22 99 33 115 curveto
+44 131 59 146 81 159 curveto
+94 140 1 polyc
+80 130 70 119 62 107 curveto
+55 96 51 84 51 72 curveto
+51 57 56 46 66 37 curveto
+76 28 89 23 106 23 curveto
+117 23 128 25 138 29 curveto
+149 33 159 38 168 45 curveto
+94 140 81 159 2 polyc
+77 164 74 170 73 175 curveto
+71 181 70 187 70 193 curveto
+70 201 72 208 74 215 curveto
+77 223 81 229 86 235 curveto
+94 244 104 252 116 257 curveto
+128 262 141 265 155 265 curveto
+164 265 173 264 182 262 curveto
+191 259 201 256 210 252 curveto
+204 220 1 polyc
+195 226 187 230 178 233 curveto
+169 236 161 237 153 237 curveto
+138 237 127 233 118 226 curveto
+109 218 104 209 104 197 curveto
+104 192 105 187 107 182 curveto
+110 177 115 170 123 159 curveto
+194 69 1 polyc
+202 78 210 88 216 100 curveto
+222 112 227 125 230 139 curveto
+262 139 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::asterisk {
+% 0 102 178 163 bbox
+begingate
+168 217 beginpath
+105 183 168 149 158 132 99 168 99 102 79 102 79 168 21 132 11 149 73 183 11 217 21 234 12 polyc
+79 199 79 265 99 265 99 199 158 234 168 217 6 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::plus {
+% 0 0 299 224 bbox
+begingate
+164 224 beginpath
+164 127 261 127 261 97 164 97 164 0 135 0 135 97 38 97 38 127 135 127 135 224 164 224 12 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::comma {
+% 0 -42 113 86 bbox
+begingate
+32 44 beginpath
+69 44 63 14 24 -41 1 -41 26 14 32 44 6 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::minus {
+% 0 96 299 30 bbox
+begingate
+38 127 beginpath
+261 127 261 97 38 97 38 127 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::period {
+% 0 0 113 45 bbox
+begingate
+29 44 beginpath
+66 44 57 0 21 0 29 44 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::slash {
+% 0 -34 120 294 bbox
+begingate
+121 260 beginpath
+152 260 5 -33 -26 -33 121 260 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::zero {
+% 0 -6 227 270 bbox
+begingate
+136 265 beginpath
+134 237 1 polyc
+125 237 117 234 109 230 curveto
+101 225 94 218 87 209 curveto
+77 194 68 175 62 152 curveto
+56 129 52 105 52 81 curveto
+52 62 56 47 63 38 curveto
+69 28 79 23 93 23 curveto
+102 23 111 25 118 30 curveto
+126 35 133 42 140 51 curveto
+150 66 159 85 165 108 curveto
+171 131 174 154 174 179 curveto
+174 198 171 212 164 222 curveto
+157 232 147 237 134 237 curveto
+136 265 1 polyc
+160 265 178 257 190 241 curveto
+203 226 209 203 209 174 curveto
+209 151 206 129 200 107 curveto
+194 85 186 65 176 48 curveto
+165 31 152 17 137 8 curveto
+123 -1 107 -5 89 -5 curveto
+66 -5 49 3 36 19 curveto
+24 34 18 57 18 86 curveto
+18 108 21 130 27 152 curveto
+33 174 41 194 52 211 curveto
+62 229 75 242 89 251 curveto
+104 260 119 265 136 265 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::one {
+% 0 0 227 260 bbox
+begingate
+23 30 beginpath
+81 30 119 230 55 217 61 247 125 260 161 260 116 30 173 30 167 0 17 0 23 30 11 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::two {
+% 0 0 227 265 bbox
+begingate
+164 126 beginpath
+52 29 176 29 170 0 1 0 7 30 125 130 6 polyc
+140 144 151 156 158 166 curveto
+164 176 168 187 168 198 curveto
+168 209 164 218 156 225 curveto
+148 232 138 236 125 236 curveto
+114 236 102 234 88 230 curveto
+75 226 60 220 45 213 curveto
+51 247 1 polyc
+66 253 80 257 93 260 curveto
+106 263 118 265 129 265 curveto
+152 265 170 259 184 247 curveto
+198 235 205 219 205 199 curveto
+205 186 201 173 195 161 curveto
+188 149 178 137 164 126 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::three {
+% 0 -6 227 270 bbox
+begingate
+56 254 beginpath
+69 257 82 260 94 262 curveto
+106 264 117 265 129 265 curveto
+152 265 170 260 184 249 curveto
+197 239 204 225 204 208 curveto
+204 191 199 177 188 165 curveto
+177 153 163 145 144 140 curveto
+159 136 169 130 176 121 curveto
+183 112 187 100 187 86 curveto
+187 72 183 59 176 46 curveto
+170 34 160 24 148 15 curveto
+138 8 127 3 114 0 curveto
+100 -3 85 -5 68 -5 curveto
+57 -5 46 -4 35 -2 curveto
+24 0 12 4 1 8 curveto
+7 41 1 polyc
+18 35 29 31 40 28 curveto
+51 25 63 23 74 23 curveto
+97 23 116 29 130 41 curveto
+144 53 151 68 151 87 curveto
+151 99 147 108 138 115 curveto
+129 121 116 125 99 125 curveto
+68 125 74 153 106 153 3 polyc
+125 153 140 157 151 166 curveto
+163 175 168 187 168 202 curveto
+168 213 164 222 156 228 curveto
+148 234 136 236 122 236 curveto
+110 236 99 235 87 233 curveto
+76 231 64 227 51 222 curveto
+56 254 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::four {
+% 0 0 227 260 bbox
+begingate
+153 260 beginpath
+198 260 164 91 201 91 196 61 159 61 147 0 112 0 124 61 6 61 13 95 41 91 129 91 12 polyc
+157 229 41 91 13 95 153 260 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::five {
+% 0 -6 227 266 bbox
+begingate
+207 260 beginpath
+202 231 94 231 82 166 3 polyc
+87 168 92 170 98 170 curveto
+103 171 109 172 115 172 curveto
+139 172 158 165 172 152 curveto
+186 139 193 122 193 100 curveto
+193 84 189 70 182 55 curveto
+175 41 165 29 152 18 curveto
+142 11 131 5 117 1 curveto
+104 -3 89 -5 73 -5 curveto
+63 -5 52 -4 41 -2 curveto
+31 0 19 2 7 6 curveto
+14 39 1 polyc
+24 34 35 30 46 27 curveto
+56 24 67 23 78 23 curveto
+101 23 120 30 134 44 curveto
+149 57 157 74 157 95 curveto
+157 110 152 121 142 130 curveto
+132 138 119 142 101 142 curveto
+92 142 83 141 73 139 curveto
+63 137 53 134 42 129 curveto
+67 260 207 260 2 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::six {
+% 0 -6 227 270 bbox
+begingate
+211 254 beginpath
+205 222 1 polyc
+198 226 191 230 182 232 curveto
+173 234 164 235 154 235 curveto
+130 235 111 228 96 213 curveto
+82 198 71 174 64 142 curveto
+76 123 1 polyc
+64 109 58 92 58 72 curveto
+58 56 62 44 69 36 curveto
+77 27 87 23 100 23 curveto
+118 23 133 30 145 44 curveto
+158 58 164 76 164 96 curveto
+164 111 160 123 152 131 curveto
+145 140 135 144 122 144 curveto
+104 144 88 137 76 123 curveto
+64 142 1 polyc
+72 152 82 159 93 164 curveto
+104 169 116 172 129 172 curveto
+151 172 168 166 180 154 curveto
+193 141 199 125 199 104 curveto
+199 87 196 71 190 57 curveto
+184 42 174 29 163 18 curveto
+155 11 145 5 134 1 curveto
+123 -3 112 -5 100 -5 curveto
+76 -5 57 3 43 18 curveto
+29 33 22 54 22 80 curveto
+22 105 26 129 32 151 curveto
+38 174 47 194 59 211 curveto
+70 228 85 242 102 251 curveto
+119 260 138 265 158 265 curveto
+167 265 176 264 185 262 curveto
+194 260 203 258 211 254 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::seven {
+% 0 0 227 260 bbox
+begingate
+46 260 beginpath
+224 260 220 245 72 0 33 0 174 230 40 230 46 260 7 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::eight {
+% 0 -6 227 270 bbox
+begingate
+153 137 beginpath
+145 111 1 polyc
+136 119 124 123 109 123 curveto
+91 123 76 118 64 107 curveto
+52 96 46 83 46 66 curveto
+46 53 51 42 60 34 curveto
+69 27 81 23 96 23 curveto
+115 23 129 28 141 39 curveto
+153 49 159 63 159 79 curveto
+159 92 154 103 145 111 curveto
+153 137 1 polyc
+166 132 176 124 183 114 curveto
+190 104 193 92 193 78 curveto
+193 54 184 34 165 18 curveto
+147 3 123 -5 94 -5 curveto
+69 -5 49 1 34 13 curveto
+19 26 12 42 12 62 curveto
+12 81 18 97 31 112 curveto
+43 126 60 136 80 139 curveto
+89 162 1 polyc
+97 155 108 151 122 151 curveto
+138 151 151 156 161 165 curveto
+171 174 177 186 177 200 curveto
+177 211 173 220 164 227 curveto
+156 233 145 237 132 237 curveto
+116 237 103 232 93 223 curveto
+82 214 77 203 77 190 curveto
+77 178 81 169 89 162 curveto
+80 139 1 polyc
+68 144 59 150 52 159 curveto
+46 168 43 178 43 191 curveto
+43 212 52 229 69 244 curveto
+87 258 109 265 135 265 curveto
+158 265 176 259 190 248 curveto
+204 236 211 222 211 204 curveto
+211 189 206 175 196 163 curveto
+185 151 171 142 153 137 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::nine {
+% 0 -6 227 270 bbox
+begingate
+16 6 beginpath
+22 38 1 polyc
+29 33 37 30 45 28 curveto
+54 25 63 24 73 24 curveto
+97 24 116 32 131 47 curveto
+146 62 156 86 164 118 curveto
+151 136 1 polyc
+163 150 169 167 169 188 curveto
+169 203 165 215 158 224 curveto
+150 233 140 237 127 237 curveto
+109 237 94 230 81 216 curveto
+69 202 63 184 63 164 curveto
+63 149 67 137 75 129 curveto
+82 120 93 116 106 116 curveto
+124 116 139 123 151 136 curveto
+164 118 1 polyc
+155 108 145 101 134 96 curveto
+123 90 110 88 97 88 curveto
+76 88 59 94 47 106 curveto
+34 118 28 135 28 156 curveto
+28 172 31 188 37 203 curveto
+44 217 53 230 65 241 curveto
+73 249 82 255 93 259 curveto
+104 263 115 265 127 265 curveto
+151 265 170 257 184 242 curveto
+198 227 205 206 205 179 curveto
+205 155 202 131 195 108 curveto
+189 85 180 66 168 49 curveto
+156 31 142 18 125 9 curveto
+108 0 89 -5 68 -5 curveto
+59 -5 51 -4 42 -2 curveto
+33 -1 24 2 16 6 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::colon {
+% 0 0 120 185 bbox
+begingate
+55 184 beginpath
+91 184 83 140 46 140 55 184 4 polyc
+248 1.00 endpath
+27 44 beginpath
+64 44 55 0 18 0 27 44 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::less {
+% 0 16 299 191 bbox
+begingate
+261 176 beginpath
+81 112 261 48 261 16 38 97 38 126 261 207 261 176 7 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::equal {
+% 0 61 299 101 bbox
+begingate
+38 162 beginpath
+261 162 261 133 38 133 38 162 4 polyc
+248 1.00 endpath
+38 91 beginpath
+261 91 261 61 38 61 38 91 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::question {
+% 0 0 189 265 bbox
+begingate
+89 44 beginpath
+80 0 45 0 53 44 89 44 4 polyc
+248 1.00 endpath
+50 245 beginpath
+62 252 74 257 86 260 curveto
+98 263 110 265 122 265 curveto
+141 265 155 260 166 252 curveto
+177 243 182 231 182 216 curveto
+182 204 179 193 173 183 curveto
+167 172 157 161 143 150 curveto
+125 135 1 polyc
+115 127 108 121 105 115 curveto
+102 110 99 102 97 91 curveto
+93 70 60 70 65 97 3 polyc
+67 108 70 117 75 124 curveto
+79 132 88 141 101 152 curveto
+119 167 1 polyc
+129 175 136 183 140 189 curveto
+144 195 146 201 146 208 curveto
+146 217 143 224 136 229 curveto
+130 234 121 236 110 236 curveto
+101 236 91 234 79 230 curveto
+68 226 56 220 44 212 curveto
+50 245 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::at {
+% 0 -62 357 313 bbox
+begingate
+218 41 beginpath
+211 60 1 polyc
+222 73 227 89 227 108 curveto
+227 120 224 130 217 137 curveto
+211 144 202 147 191 147 curveto
+174 147 160 141 149 128 curveto
+137 115 132 99 132 81 curveto
+132 68 135 58 142 51 curveto
+148 44 157 40 169 40 curveto
+186 40 199 46 211 60 curveto
+218 41 1 polyc
+210 33 202 26 192 22 curveto
+183 18 173 15 163 15 curveto
+146 15 132 21 121 33 curveto
+109 44 104 59 104 76 curveto
+104 102 112 124 130 143 curveto
+147 162 167 172 190 172 curveto
+201 172 210 170 219 165 curveto
+227 160 234 154 238 146 curveto
+243 168 268 168 243 40 3 polyc
+263 43 280 54 294 71 curveto
+307 89 313 110 313 134 curveto
+313 161 304 183 285 200 curveto
+266 217 241 226 210 226 curveto
+190 226 170 222 150 215 curveto
+131 208 114 198 99 184 curveto
+83 169 69 151 60 130 curveto
+51 110 46 89 46 68 curveto
+46 37 56 12 76 -7 curveto
+97 -27 122 -37 154 -37 curveto
+169 -37 183 -35 198 -30 curveto
+213 -24 228 -17 244 -6 curveto
+258 -26 1 polyc
+242 -37 225 -46 207 -53 curveto
+189 -59 170 -62 151 -62 curveto
+114 -62 83 -49 58 -24 curveto
+33 0 21 32 21 70 curveto
+21 96 27 121 39 146 curveto
+51 170 68 191 90 209 curveto
+106 222 125 232 145 240 curveto
+166 247 188 251 210 251 curveto
+247 251 278 240 302 218 curveto
+327 196 339 168 339 135 curveto
+339 101 327 73 303 50 curveto
+280 27 250 15 213 15 curveto
+218 41 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::A {
+% 0 0 244 260 bbox
+begingate
+131 260 beginpath
+171 260 219 0 183 0 172 67 166 96 144 225 71 96 166 96 172 67 55 67 18 0 -19 0 12 polyc
+131 260 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::B {
+% 0 0 245 260 bbox
+begingate
+60 260 beginpath
+150 260 1 polyc
+174 260 193 255 205 246 curveto
+217 237 223 224 223 205 curveto
+223 189 218 174 207 162 curveto
+197 150 183 143 166 140 curveto
+162 115 1 polyc
+154 121 142 124 125 124 curveto
+69 124 50 29 107 29 3 polyc
+128 29 145 34 156 44 curveto
+168 53 173 67 173 85 curveto
+173 99 169 108 162 115 curveto
+166 140 170 165 2 polyc
+181 173 186 184 186 199 curveto
+186 210 183 218 176 223 curveto
+168 229 157 231 142 231 curveto
+90 231 74 153 127 153 3 polyc
+145 153 160 157 170 165 curveto
+166 140 1 polyc
+181 137 192 131 199 122 curveto
+206 112 210 100 210 85 curveto
+210 59 200 38 181 23 curveto
+161 8 135 0 101 0 curveto
+10 0 60 260 2 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::C {
+% 0 -6 249 270 bbox
+begingate
+248 240 beginpath
+241 203 1 polyc
+230 214 218 223 205 228 curveto
+193 233 179 236 165 236 curveto
+145 236 127 231 112 222 curveto
+97 212 84 198 73 178 curveto
+67 166 61 153 58 139 curveto
+54 125 52 110 52 96 curveto
+52 73 58 55 70 42 curveto
+83 30 100 24 124 24 curveto
+140 24 155 26 170 31 curveto
+185 36 200 44 214 55 curveto
+205 13 1 polyc
+192 7 178 2 164 -1 curveto
+150 -4 135 -5 121 -5 curveto
+88 -5 62 4 43 22 curveto
+24 40 15 65 15 98 curveto
+15 118 19 139 26 159 curveto
+33 179 43 197 56 213 curveto
+71 231 87 244 105 252 curveto
+123 261 144 265 168 265 curveto
+183 265 197 263 211 259 curveto
+224 254 236 248 248 240 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::D {
+% 0 0 275 260 bbox
+begingate
+60 260 beginpath
+136 260 134 231 90 231 51 29 97 29 5 polyc
+136 29 166 40 188 63 curveto
+210 86 220 117 220 159 curveto
+220 184 214 202 200 214 curveto
+186 225 164 231 134 231 curveto
+136 260 1 polyc
+176 260 206 251 227 234 curveto
+247 217 258 192 258 159 curveto
+258 136 254 115 246 95 curveto
+238 74 227 57 214 43 curveto
+200 28 182 18 161 11 curveto
+140 4 115 0 86 0 curveto
+10 0 60 260 2 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::E {
+% 0 0 225 260 bbox
+begingate
+60 260 beginpath
+225 260 219 230 90 230 75 153 199 153 193 124 69 124 51 30 183 30 177 0 10 0 60 260 12 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::F {
+% 0 0 205 260 bbox
+begingate
+60 260 beginpath
+209 260 204 230 90 230 75 154 178 154 172 124 69 124 45 0 10 0 60 260 10 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::G {
+% 0 -6 276 270 bbox
+begingate
+195 39 beginpath
+208 107 150 107 156 136 248 136 226 21 5 polyc
+210 13 193 6 175 2 curveto
+157 -3 139 -5 120 -5 curveto
+88 -5 62 4 44 22 curveto
+25 40 16 65 16 98 curveto
+16 125 22 150 33 174 curveto
+44 198 59 219 79 235 curveto
+92 245 105 252 120 257 curveto
+135 262 151 265 169 265 curveto
+185 265 201 263 216 259 curveto
+231 254 245 248 259 240 curveto
+251 203 1 polyc
+241 213 229 222 215 228 curveto
+201 233 186 236 170 236 curveto
+151 236 135 233 121 226 curveto
+107 219 94 208 83 193 curveto
+74 180 67 166 61 149 curveto
+56 132 53 114 53 97 curveto
+53 72 59 54 72 42 curveto
+84 30 103 24 127 24 curveto
+140 24 152 25 163 27 curveto
+174 30 185 34 195 39 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::H {
+% 0 0 268 260 bbox
+begingate
+60 260 beginpath
+96 260 75 153 203 153 223 260 259 260 208 0 173 0 197 124 69 124 45 0 10 0 60 260 12 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::I {
+% 0 0 105 260 bbox
+begingate
+60 260 beginpath
+96 260 45 0 10 0 60 260 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::J {
+% 0 -72 105 332 bbox
+begingate
+60 260 beginpath
+95 260 48 18 2 polyc
+42 -13 31 -36 17 -50 curveto
+2 -64 -18 -71 -45 -71 curveto
+-59 -71 -53 -42 -42 -42 3 polyc
+-26 -42 -14 -37 -6 -28 curveto
+2 -19 8 -4 13 18 curveto
+60 260 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::K {
+% 0 0 234 260 bbox
+begingate
+60 260 beginpath
+96 260 74 150 211 260 258 260 103 136 216 0 173 0 69 127 45 0 10 0 60 260 11 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::L {
+% 0 0 199 260 bbox
+begingate
+60 260 beginpath
+95 260 51 29 177 29 172 0 10 0 60 260 6 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::M {
+% 0 0 308 260 bbox
+begingate
+60 260 beginpath
+113 260 143 85 244 260 298 260 247 0 213 0 258 228 156 50 121 50 88 229 44 0 10 0 12 polyc
+60 260 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::N {
+% 0 0 267 260 bbox
+begingate
+60 260 beginpath
+108 260 179 37 223 260 257 260 207 0 159 0 87 224 44 0 10 0 60 260 10 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::O {
+% 0 -6 281 270 bbox
+begingate
+117 -5 beginpath
+118 24 1 polyc
+137 24 154 28 169 38 curveto
+184 47 197 61 207 80 curveto
+214 92 220 106 223 119 curveto
+227 133 229 147 229 161 curveto
+229 185 223 203 212 216 curveto
+200 230 184 236 163 236 curveto
+143 236 126 231 112 222 curveto
+97 213 84 199 73 179 curveto
+66 167 61 154 57 141 curveto
+54 127 52 113 52 99 curveto
+52 75 57 56 69 43 curveto
+81 30 97 24 118 24 curveto
+117 -5 1 polyc
+85 -5 60 4 42 23 curveto
+23 42 14 68 14 101 curveto
+14 120 18 139 25 159 curveto
+32 178 42 196 55 211 curveto
+69 229 86 242 104 251 curveto
+122 260 142 265 164 265 curveto
+196 265 221 255 239 237 curveto
+257 218 266 192 266 160 curveto
+266 140 263 120 256 101 curveto
+249 82 239 64 226 49 curveto
+211 30 195 17 177 8 curveto
+159 -1 139 -5 117 -5 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::P {
+% 0 0 215 260 bbox
+begingate
+60 260 beginpath
+142 260 136 231 90 231 71 133 115 133 5 polyc
+135 133 151 139 161 149 curveto
+172 159 177 174 177 193 curveto
+177 205 174 214 166 221 curveto
+159 228 149 231 136 231 curveto
+142 260 1 polyc
+165 260 183 254 196 243 curveto
+208 232 214 216 214 195 curveto
+214 166 205 144 187 128 curveto
+169 112 143 104 110 104 curveto
+65 104 45 0 10 0 60 260 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::Q {
+% 0 -46 281 311 bbox
+begingate
+129 -5 beginpath
+127 -5 126 -5 125 -5 curveto
+123 -5 121 -5 118 -5 curveto
+118 24 1 polyc
+137 24 154 28 169 38 curveto
+184 47 197 61 207 80 curveto
+214 92 220 106 223 119 curveto
+227 133 229 147 229 161 curveto
+229 185 223 203 212 216 curveto
+200 230 184 236 163 236 curveto
+143 236 126 231 112 222 curveto
+97 213 84 199 73 179 curveto
+66 167 61 154 57 141 curveto
+54 127 52 113 52 99 curveto
+52 75 57 56 69 43 curveto
+81 30 97 24 118 24 curveto
+118 -5 1 polyc
+86 -5 60 4 42 23 curveto
+24 42 15 67 15 100 curveto
+15 120 18 139 25 158 curveto
+32 178 42 196 55 211 curveto
+69 229 85 242 104 251 curveto
+122 260 142 265 164 265 curveto
+196 265 221 255 239 237 curveto
+257 218 266 192 266 160 curveto
+266 125 257 93 238 64 curveto
+219 35 194 14 163 2 curveto
+198 -46 159 -46 129 -5 3 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::R {
+% 0 0 248 260 bbox
+begingate
+154 125 beginpath
+160 154 1 polyc
+171 163 177 176 177 192 curveto
+177 205 173 214 166 221 curveto
+159 228 148 231 134 231 curveto
+90 231 72 139 117 139 3 polyc
+135 139 150 144 160 154 curveto
+154 125 1 polyc
+162 123 168 119 173 112 curveto
+178 105 184 91 190 71 curveto
+212 0 175 0 155 67 3 polyc
+150 84 144 95 137 101 curveto
+130 107 119 110 105 110 curveto
+66 110 45 0 10 0 60 260 139 260 5 polyc
+164 260 182 255 195 244 curveto
+208 233 214 217 214 197 curveto
+214 179 209 163 198 150 curveto
+187 137 172 128 154 125 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::S {
+% 0 -6 226 270 bbox
+begingate
+215 251 beginpath
+208 217 1 polyc
+197 223 185 228 173 231 curveto
+162 235 151 236 140 236 curveto
+119 236 102 232 90 222 curveto
+77 213 71 201 71 186 curveto
+71 177 73 171 78 167 curveto
+83 162 94 157 113 152 curveto
+134 147 1 polyc
+158 141 175 133 184 124 curveto
+193 114 198 101 198 84 curveto
+198 58 188 36 167 20 curveto
+146 3 119 -5 86 -5 curveto
+72 -5 58 -4 44 -1 curveto
+30 2 16 6 2 11 curveto
+9 48 1 polyc
+22 40 35 34 48 30 curveto
+61 26 74 24 87 24 curveto
+109 24 126 28 139 38 curveto
+153 48 159 61 159 76 curveto
+159 87 157 95 151 100 curveto
+146 105 135 110 117 115 curveto
+96 120 1 polyc
+72 126 56 134 47 142 curveto
+38 150 34 161 34 176 curveto
+34 202 44 223 64 240 curveto
+84 256 110 265 142 265 curveto
+154 265 166 264 178 261 curveto
+191 259 203 256 215 251 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::T {
+% 0 0 218 260 bbox
+begingate
+21 260 beginpath
+241 260 235 230 143 230 98 0 63 0 107 230 15 230 21 260 8 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::U {
+% 0 -6 261 266 bbox
+begingate
+55 260 beginpath
+91 260 60 102 2 polyc
+59 95 58 89 57 85 curveto
+57 80 56 76 56 72 curveto
+56 56 61 44 70 36 curveto
+79 28 92 24 109 24 curveto
+132 24 149 30 162 42 curveto
+174 54 183 74 188 102 curveto
+219 260 254 260 223 98 3 polyc
+216 63 203 37 184 20 curveto
+165 3 139 -5 105 -5 curveto
+79 -5 59 1 43 15 curveto
+28 28 21 45 21 68 curveto
+21 72 21 76 22 81 curveto
+22 86 23 92 24 98 curveto
+55 260 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::V {
+% 0 0 244 260 bbox
+begingate
+73 0 beginpath
+28 260 62 260 100 36 226 260 265 260 114 0 73 0 7 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::W {
+% 0 0 353 260 bbox
+begingate
+34 260 beginpath
+68 260 81 39 179 260 218 260 231 39 328 260 364 260 248 0 204 0 192 217 95 0 50 0 12 polyc
+34 260 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::X {
+% 0 0 244 260 bbox
+begingate
+49 260 beginpath
+84 260 129 166 210 260 251 260 144 136 208 0 173 0 121 110 26 0 -15 0 106 140 49 260 12 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::Y {
+% 0 0 218 260 bbox
+begingate
+22 260 beginpath
+60 260 109 153 201 260 241 260 123 124 99 0 64 0 88 124 22 260 9 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::Z {
+% 0 0 244 260 bbox
+begingate
+47 260 beginpath
+251 260 246 233 44 30 210 30 204 0 -8 0 -3 27 199 230 41 230 47 260 10 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::backslash {
+% 0 -34 120 294 bbox
+begingate
+60 260 beginpath
+94 -33 64 -33 30 260 60 260 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::underscore {
+% 0 -85 178 25 bbox
+begingate
+182 -59 beginpath
+182 -84 -3 -84 -3 -59 182 -59 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::a {
+% 0 -6 219 205 bbox
+begingate
+192 111 beginpath
+170 0 138 0 144 30 130 41 4 polyc
+143 53 151 70 156 91 curveto
+157 98 125 98 2 polyc
+99 98 79 95 67 88 curveto
+54 80 48 70 48 55 curveto
+48 45 51 37 57 31 curveto
+64 25 73 22 84 22 curveto
+102 22 117 28 130 41 curveto
+144 30 1 polyc
+134 18 124 9 112 4 curveto
+100 -2 86 -5 71 -5 curveto
+55 -5 41 0 31 10 curveto
+20 20 15 33 15 49 curveto
+15 72 24 90 42 103 curveto
+60 117 85 123 117 123 curveto
+162 123 163 132 2 polyc
+164 133 164 134 164 135 curveto
+164 136 164 138 164 140 curveto
+164 150 160 158 151 164 curveto
+143 170 131 173 116 173 curveto
+106 173 95 171 84 169 curveto
+73 166 62 162 50 157 curveto
+56 186 1 polyc
+68 191 79 194 91 196 curveto
+103 199 114 200 125 200 curveto
+148 200 165 195 177 185 curveto
+189 175 195 160 195 141 curveto
+195 137 195 133 194 128 curveto
+194 123 193 117 192 111 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::b {
+% 0 -6 226 277 bbox
+begingate
+77 165 beginpath
+83 145 1 polyc
+76 135 71 124 67 111 curveto
+63 98 61 86 61 73 curveto
+61 57 65 45 72 35 curveto
+80 26 90 22 104 22 curveto
+114 22 123 24 132 29 curveto
+140 34 148 40 154 50 curveto
+161 59 166 70 170 83 curveto
+175 96 177 108 177 119 curveto
+177 136 173 149 165 159 curveto
+157 168 147 173 133 173 curveto
+123 173 114 171 105 166 curveto
+97 161 89 154 83 145 curveto
+77 165 1 polyc
+85 176 95 185 107 191 curveto
+119 197 131 200 144 200 curveto
+164 200 180 193 192 180 curveto
+203 166 209 148 209 125 curveto
+209 106 206 88 199 70 curveto
+192 53 182 37 169 23 curveto
+161 14 151 7 141 2 curveto
+130 -3 118 -5 106 -5 curveto
+94 -5 83 -2 73 4 curveto
+64 9 56 18 51 30 curveto
+45 0 13 0 66 271 98 271 77 165 5 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::c {
+% 0 -6 196 205 bbox
+begingate
+191 188 beginpath
+185 156 1 polyc
+177 161 169 166 160 168 curveto
+152 171 143 173 133 173 curveto
+123 173 113 171 104 167 curveto
+95 164 87 158 81 152 curveto
+71 142 63 130 58 116 curveto
+52 103 50 89 50 74 curveto
+50 57 54 44 63 35 curveto
+72 26 85 22 103 22 curveto
+112 22 121 23 131 26 curveto
+141 29 151 33 162 38 curveto
+156 6 1 polyc
+147 3 137 0 127 -2 curveto
+117 -4 107 -5 97 -5 curveto
+71 -5 51 1 37 14 curveto
+23 27 16 46 16 70 curveto
+16 90 20 109 27 126 curveto
+35 143 45 158 60 172 curveto
+69 181 81 188 94 193 curveto
+107 197 121 200 137 200 curveto
+146 200 155 199 164 197 curveto
+173 195 182 192 191 188 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::d {
+% 0 -6 226 277 bbox
+begingate
+149 29 beginpath
+140 18 130 9 119 4 curveto
+107 -2 94 -5 80 -5 curveto
+60 -5 45 2 33 15 curveto
+22 28 16 46 16 69 curveto
+16 89 20 107 27 125 curveto
+33 142 43 158 56 172 curveto
+65 181 75 188 86 193 curveto
+96 197 108 200 119 200 curveto
+132 200 143 197 153 191 curveto
+162 185 170 176 175 165 curveto
+154 160 1 polyc
+146 169 136 173 122 173 curveto
+112 173 103 171 94 166 curveto
+85 161 78 155 72 146 curveto
+65 136 60 125 56 112 curveto
+52 99 50 87 50 75 curveto
+50 58 53 45 61 36 curveto
+69 26 79 22 93 22 curveto
+103 22 112 24 120 29 curveto
+129 34 136 41 143 50 curveto
+150 60 155 71 159 84 curveto
+163 97 165 109 165 122 curveto
+165 138 161 151 154 160 curveto
+175 165 196 271 228 271 175 0 143 0 149 29 6 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::e {
+% 0 -6 219 205 bbox
+begingate
+199 90 beginpath
+50 90 56 115 172 115 3 polyc
+172 117 172 119 172 121 curveto
+172 123 173 125 173 127 curveto
+173 141 168 152 160 160 curveto
+152 168 141 173 126 173 curveto
+110 173 96 168 84 158 curveto
+72 147 63 133 56 115 curveto
+50 90 1 polyc
+50 85 49 82 49 79 curveto
+49 77 49 75 49 73 curveto
+49 57 54 44 63 35 curveto
+73 27 87 22 106 22 curveto
+119 22 133 24 145 27 curveto
+157 30 169 35 180 41 curveto
+174 9 1 polyc
+162 4 150 1 138 -2 curveto
+126 -4 113 -5 101 -5 curveto
+74 -5 53 1 38 14 curveto
+24 27 16 46 16 69 curveto
+16 90 20 109 27 126 curveto
+35 144 45 159 59 173 curveto
+68 182 79 188 92 193 curveto
+104 197 117 200 131 200 curveto
+153 200 171 193 184 180 curveto
+197 167 204 149 204 127 curveto
+204 121 203 116 203 109 curveto
+202 103 201 97 199 90 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::f {
+% 0 0 126 271 bbox
+begingate
+170 271 beginpath
+165 244 135 244 2 polyc
+123 244 115 242 109 237 curveto
+104 233 100 224 98 212 curveto
+94 195 147 195 142 170 90 170 56 0 24 0 57 170 27 170 31 195 62 195 65 209 11 polyc
+69 232 77 248 88 257 curveto
+99 266 116 271 140 271 curveto
+170 271 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::g {
+% 0 -75 226 274 bbox
+begingate
+213 195 beginpath
+179 24 1 polyc
+173 -9 161 -34 143 -50 curveto
+125 -66 100 -74 70 -74 curveto
+59 -74 48 -73 38 -72 curveto
+29 -70 20 -67 11 -64 curveto
+17 -33 1 polyc
+25 -38 34 -42 42 -44 curveto
+51 -46 61 -48 71 -48 curveto
+91 -48 108 -42 121 -31 curveto
+134 -20 142 -4 147 17 curveto
+149 31 1 polyc
+140 21 130 13 118 8 curveto
+106 3 94 0 80 0 curveto
+60 0 45 7 33 20 curveto
+22 33 16 51 16 73 curveto
+16 91 20 109 27 126 curveto
+33 144 43 159 56 172 curveto
+64 181 73 188 84 193 curveto
+95 197 107 200 119 200 curveto
+132 200 143 197 153 191 curveto
+163 185 170 176 175 165 curveto
+153 160 1 polyc
+146 169 135 173 122 173 curveto
+113 173 105 171 97 168 curveto
+90 165 83 160 78 154 curveto
+69 144 62 132 57 119 curveto
+52 105 50 91 50 77 curveto
+50 61 53 48 61 40 curveto
+68 31 79 27 93 27 curveto
+113 27 130 36 144 54 curveto
+158 73 164 96 164 123 curveto
+164 139 161 151 153 160 curveto
+175 165 180 195 213 195 3 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::h {
+% 0 0 226 271 bbox
+begingate
+199 118 beginpath
+176 0 144 0 166 117 3 polyc
+168 122 168 127 169 131 curveto
+170 135 170 138 170 141 curveto
+170 151 167 158 161 164 curveto
+154 169 146 172 135 172 curveto
+118 172 103 166 90 154 curveto
+78 143 69 127 66 108 curveto
+45 0 13 0 65 271 97 271 77 164 5 polyc
+85 175 95 184 108 190 curveto
+120 197 134 200 148 200 curveto
+165 200 178 195 188 186 curveto
+197 177 202 163 202 147 curveto
+202 142 202 138 201 133 curveto
+201 128 200 123 199 118 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::i {
+% 0 0 99 271 bbox
+begingate
+65 271 beginpath
+97 271 90 230 57 230 65 271 4 polyc
+248 1.00 endpath
+51 195 beginpath
+83 195 45 0 13 0 51 195 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::j {
+% 0 -75 99 346 bbox
+begingate
+52 195 beginpath
+84 195 45 -3 45 -4 3 polyc
+41 -27 36 -42 30 -50 curveto
+25 -58 17 -64 7 -68 curveto
+-3 -72 -15 -74 -28 -74 curveto
+-40 -74 -35 -47 -27 -47 3 polyc
+-14 -47 -5 -44 0 -39 curveto
+5 -34 10 -22 13 -3 curveto
+52 195 1 polyc
+248 1.00 endpath
+67 271 beginpath
+99 271 91 230 59 230 67 271 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::k {
+% 0 0 207 271 bbox
+begingate
+65 271 beginpath
+97 271 67 113 177 195 218 195 96 102 185 0 146 0 63 95 45 0 13 0 65 271 11 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::l {
+% 0 0 99 271 bbox
+begingate
+65 271 beginpath
+97 271 45 0 13 0 65 271 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::m {
+% 0 0 347 200 bbox
+begingate
+320 118 beginpath
+297 0 265 0 288 117 3 polyc
+289 122 289 126 290 130 curveto
+290 133 291 136 291 139 curveto
+291 149 288 157 282 163 curveto
+276 169 268 172 258 172 curveto
+242 172 228 166 216 154 curveto
+204 143 196 128 192 109 curveto
+171 0 139 0 162 117 3 polyc
+163 121 163 125 164 129 curveto
+164 132 164 136 164 138 curveto
+164 149 161 157 156 163 curveto
+150 169 142 172 132 172 curveto
+116 172 102 166 90 154 curveto
+77 143 70 128 66 109 curveto
+45 0 13 0 51 195 83 195 77 165 5 polyc
+85 176 96 185 107 191 curveto
+119 197 131 200 145 200 curveto
+159 200 171 196 180 189 curveto
+189 181 194 171 196 158 curveto
+206 171 217 182 230 189 curveto
+243 196 256 200 271 200 curveto
+287 200 300 195 309 185 curveto
+318 176 323 162 323 144 curveto
+323 141 323 136 322 132 curveto
+322 127 321 122 320 118 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::n {
+% 0 0 226 200 bbox
+begingate
+199 118 beginpath
+176 0 144 0 166 117 3 polyc
+168 122 168 127 169 131 curveto
+170 135 170 138 170 141 curveto
+170 151 167 158 161 164 curveto
+154 169 146 172 135 172 curveto
+118 172 103 166 90 155 curveto
+78 143 70 128 66 108 curveto
+45 0 13 0 50 195 82 195 76 164 5 polyc
+85 176 96 184 108 191 curveto
+121 197 134 200 148 200 curveto
+165 200 178 195 188 186 curveto
+197 177 202 163 202 147 curveto
+202 142 202 138 201 133 curveto
+201 128 200 123 199 118 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::o {
+% 0 -6 218 205 bbox
+begingate
+91 -5 beginpath
+68 -5 50 2 36 16 curveto
+23 30 16 49 16 74 curveto
+16 88 19 102 23 117 curveto
+28 132 34 144 41 154 curveto
+53 170 65 181 80 189 curveto
+94 196 110 200 128 200 curveto
+124 173 1 polyc
+112 173 101 170 92 164 curveto
+83 159 74 150 67 138 curveto
+61 130 57 120 54 109 curveto
+51 98 50 87 50 75 curveto
+50 57 53 44 61 35 curveto
+68 26 79 22 94 22 curveto
+116 22 133 31 148 50 curveto
+162 69 169 93 169 122 curveto
+169 138 165 151 157 160 curveto
+150 168 139 173 124 173 curveto
+128 200 1 polyc
+150 200 168 193 181 179 curveto
+195 165 202 147 202 125 curveto
+202 109 200 94 195 79 curveto
+191 63 185 51 177 41 curveto
+166 25 153 14 139 6 curveto
+125 -1 109 -5 91 -5 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::p {
+% 0 -75 226 274 bbox
+begingate
+78 165 beginpath
+83 144 1 polyc
+77 135 72 124 68 111 curveto
+64 98 62 85 62 72 curveto
+62 56 65 44 73 35 curveto
+80 26 91 22 104 22 curveto
+115 22 124 24 133 29 curveto
+141 34 149 41 155 50 curveto
+161 59 167 70 171 83 curveto
+175 96 177 108 177 120 curveto
+177 137 173 150 166 159 curveto
+158 168 148 173 134 173 curveto
+124 173 115 170 106 166 curveto
+98 161 90 154 83 144 curveto
+78 165 1 polyc
+86 177 96 185 108 191 curveto
+120 197 133 200 147 200 curveto
+167 200 182 193 193 180 curveto
+205 167 210 149 210 125 curveto
+210 106 207 88 200 70 curveto
+193 53 183 37 170 23 curveto
+162 14 152 7 141 2 curveto
+130 -3 119 -5 107 -5 curveto
+93 -5 82 -2 72 4 curveto
+63 9 56 18 51 29 curveto
+31 -74 -1 -74 51 195 83 195 78 165 5 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::q {
+% 0 -74 226 274 bbox
+begingate
+149 29 beginpath
+143 51 1 polyc
+158 70 165 94 165 121 curveto
+165 138 161 151 154 160 curveto
+146 168 136 173 122 173 curveto
+112 173 102 171 94 166 curveto
+85 161 78 154 71 145 curveto
+65 136 59 125 55 112 curveto
+52 99 50 87 50 75 curveto
+50 57 53 44 60 35 curveto
+68 26 78 22 92 22 curveto
+112 22 129 31 143 51 curveto
+149 29 1 polyc
+140 18 130 9 118 4 curveto
+107 -2 94 -5 80 -5 curveto
+60 -5 44 2 33 15 curveto
+22 28 16 46 16 70 curveto
+16 89 20 107 27 124 curveto
+34 142 44 158 56 172 curveto
+65 181 74 188 85 192 curveto
+96 197 108 200 119 200 curveto
+134 200 146 197 155 191 curveto
+164 186 171 177 175 165 curveto
+181 195 213 195 161 -73 129 -73 149 29 5 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::r {
+% 0 0 147 200 bbox
+begingate
+159 165 beginpath
+156 167 152 169 148 169 curveto
+144 170 139 171 134 171 curveto
+117 171 102 164 90 151 curveto
+77 138 68 121 64 99 curveto
+45 0 13 0 51 195 83 195 77 165 5 polyc
+85 176 95 185 107 191 curveto
+119 197 131 200 145 200 curveto
+148 200 152 200 155 199 curveto
+158 199 162 198 165 197 curveto
+159 165 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::s {
+% 0 -6 186 205 bbox
+begingate
+178 189 beginpath
+172 159 1 polyc
+164 164 155 167 145 169 curveto
+136 172 126 173 116 173 curveto
+99 173 86 170 77 164 curveto
+67 159 62 151 62 141 curveto
+62 129 73 121 96 114 curveto
+98 114 99 114 100 113 curveto
+110 110 1 polyc
+131 104 145 98 153 92 curveto
+160 85 163 76 163 65 curveto
+163 44 155 27 139 14 curveto
+122 1 101 -5 74 -5 curveto
+64 -5 53 -4 42 -2 curveto
+30 0 18 3 4 7 curveto
+10 40 1 polyc
+22 34 34 30 45 26 curveto
+56 23 67 22 78 22 curveto
+93 22 106 25 116 32 curveto
+126 39 131 47 131 57 curveto
+131 69 118 78 92 84 curveto
+89 85 78 88 2 polyc
+61 92 50 98 42 105 curveto
+34 112 31 121 31 132 curveto
+31 153 38 169 54 181 curveto
+70 194 91 200 118 200 curveto
+128 200 139 199 149 197 curveto
+159 195 169 193 178 189 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::t {
+% 0 0 140 251 bbox
+begingate
+151 195 beginpath
+146 170 82 170 61 64 3 polyc
+61 60 60 57 60 54 curveto
+59 52 59 50 59 48 curveto
+59 41 61 35 66 32 curveto
+70 29 78 27 87 27 curveto
+120 27 114 0 84 0 3 polyc
+65 0 51 4 41 11 curveto
+32 19 27 30 27 45 curveto
+27 48 27 51 28 54 curveto
+28 57 29 60 29 64 curveto
+50 170 23 170 28 195 55 195 65 250 97 250 87 195 151 195 8 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::u {
+% 0 -6 226 201 bbox
+begingate
+24 77 beginpath
+47 195 79 195 56 79 3 polyc
+55 73 54 68 54 64 curveto
+53 60 53 56 53 54 curveto
+53 44 56 36 62 31 curveto
+68 26 76 23 87 23 curveto
+105 23 119 29 132 40 curveto
+145 52 153 67 157 87 curveto
+178 195 210 195 172 0 140 0 147 31 5 polyc
+138 19 127 10 114 4 curveto
+102 -2 89 -5 75 -5 curveto
+57 -5 44 0 35 9 curveto
+25 18 20 31 20 48 curveto
+20 52 21 56 21 61 curveto
+22 66 23 72 24 77 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::v {
+% 0 0 211 196 bbox
+begingate
+26 195 beginpath
+60 195 88 29 181 195 215 195 104 0 61 0 26 195 7 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::w {
+% 0 0 292 196 bbox
+begingate
+30 195 beginpath
+62 195 70 38 143 195 180 195 191 38 260 195 292 195 203 0 165 0 156 162 81 0 44 0 12 polyc
+30 195 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::x {
+% 0 0 211 196 bbox
+begingate
+214 195 beginpath
+125 99 179 0 143 0 101 77 30 0 -9 0 87 103 36 195 72 195 110 125 175 195 214 195 12 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::y {
+% 0 -75 211 270 bbox
+begingate
+88 -18 beginpath
+74 -43 62 -59 52 -65 curveto
+43 -71 31 -74 16 -74 curveto
+-9 -74 -3 -47 15 -47 3 polyc
+24 -47 32 -45 38 -40 curveto
+44 -35 51 -26 59 -11 curveto
+69 7 26 195 60 195 92 46 181 195 215 195 88 -18 7 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::z {
+% 0 0 187 196 bbox
+begingate
+41 195 beginpath
+194 195 188 166 41 26 162 26 157 0 -1 0 5 29 152 169 36 169 41 195 10 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::tilde {
+% 0 227 178 50 bbox
+begingate
+117 239 beginpath
+110 248 1 polyc
+108 250 106 252 104 253 curveto
+103 254 101 255 99 255 curveto
+94 255 91 253 88 249 curveto
+85 244 82 237 80 228 curveto
+59 228 1 polyc
+62 244 67 256 75 264 curveto
+82 273 91 277 102 277 curveto
+106 277 110 276 114 274 curveto
+118 273 121 270 124 266 curveto
+132 257 1 polyc
+134 255 135 254 137 253 curveto
+139 251 140 251 143 250 curveto
+147 250 151 252 154 256 curveto
+156 260 159 267 161 277 curveto
+183 277 1 polyc
+180 261 174 249 167 241 curveto
+159 232 150 228 139 228 curveto
+135 228 131 229 127 231 curveto
+123 232 120 235 117 239 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::cent {
+% 0 -55 227 304 bbox
+begingate
+155 199 beginpath
+163 199 171 197 179 195 curveto
+186 193 194 191 201 188 curveto
+195 156 1 polyc
+189 160 183 164 176 166 curveto
+169 169 160 171 149 172 curveto
+120 22 103 22 132 172 3 polyc
+111 169 94 158 80 140 curveto
+66 121 59 99 59 74 curveto
+59 59 63 47 70 38 curveto
+77 30 88 24 103 22 curveto
+120 22 1 polyc
+128 23 136 24 145 27 curveto
+153 30 162 33 172 38 curveto
+166 6 1 polyc
+158 3 150 1 142 -1 curveto
+133 -3 125 -4 116 -5 curveto
+105 -55 88 -55 98 -5 3 polyc
+75 -4 58 4 45 17 curveto
+33 30 26 47 26 70 curveto
+26 105 37 135 57 159 curveto
+78 183 104 197 137 199 curveto
+147 249 164 249 155 199 3 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::yen {
+% 0 0 227 260 bbox
+begingate
+195 79 beginpath
+124 79 108 0 73 0 88 79 16 79 20 101 93 101 95 110 85 137 27 137 31 158 78 158 12 polyc
+42 260 75 260 117 138 206 260 240 260 165 158 211 158 207 137 149 137 130 110 128 101 199 101 12 polyc
+195 79 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::fi {
+% 0 0 230 271 bbox
+begingate
+196 271 beginpath
+229 271 221 230 189 230 196 271 4 polyc
+248 1.00 endpath
+170 271 beginpath
+165 244 135 244 2 polyc
+123 244 115 242 109 237 curveto
+104 233 100 224 98 212 curveto
+94 195 214 195 176 0 144 0 178 170 90 170 56 0 24 0 57 170 27 170 31 195 62 195 12 polyc
+65 209 1 polyc
+69 232 77 248 88 257 curveto
+99 266 116 271 140 271 curveto
+170 271 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::fl {
+% 0 0 230 271 bbox
+begingate
+140 271 beginpath
+229 271 176 0 144 0 192 244 135 244 5 polyc
+123 244 115 242 109 237 curveto
+104 233 100 224 98 212 curveto
+94 195 147 195 142 170 90 170 56 0 24 0 57 170 27 170 31 195 62 195 65 209 11 polyc
+69 232 77 248 88 257 curveto
+99 266 116 271 140 271 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::bullet {
+% 0 80 210 104 bbox
+begingate
+53 133 beginpath
+53 147 58 159 69 169 curveto
+79 179 91 184 106 184 curveto
+120 184 132 179 142 169 curveto
+152 159 157 147 157 133 curveto
+157 118 152 106 142 96 curveto
+132 86 120 81 105 81 curveto
+91 81 78 86 68 96 curveto
+58 106 53 118 53 133 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::grave {
+% 0 220 178 66 bbox
+begingate
+102 285 beginpath
+138 220 112 220 68 285 102 285 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::acute {
+% 0 219 178 66 bbox
+begingate
+152 285 beginpath
+186 285 117 220 90 220 152 285 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::bar {
+% 0 -85 120 357 bbox
+begingate
+75 273 beginpath
+75 -84 45 -84 45 273 75 273 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::cedilla {
+% 0 -69 178 69 bbox
+begingate
+83 0 beginpath
+87 -6 90 -11 92 -16 curveto
+94 -22 95 -26 95 -31 curveto
+95 -43 91 -52 82 -59 curveto
+74 -65 62 -69 47 -69 curveto
+42 -69 37 -68 32 -68 curveto
+27 -67 22 -66 17 -65 curveto
+21 -42 1 polyc
+26 -44 31 -45 35 -46 curveto
+40 -47 44 -47 49 -47 curveto
+56 -47 62 -46 66 -42 curveto
+70 -39 72 -34 72 -28 curveto
+72 -24 71 -20 70 -16 curveto
+68 -12 66 -7 62 0 curveto
+83 0 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::emdash {
+% 0 85 357 26 bbox
+begingate
+20 110 beginpath
+342 110 337 85 15 85 20 110 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::AE {
+% 0 0 347 260 bbox
+begingate
+355 260 beginpath
+349 230 220 230 204 153 328 153 323 124 199 124 180 30 313 30 307 0 139 0 152 67 158 96 12 polyc
+185 232 162 232 78 96 158 96 152 67 61 67 20 0 -16 0 143 260 355 260 10 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::ordfem {
+% 0 81 168 184 bbox
+begingate
+157 203 beginpath
+142 125 116 125 120 144 110 154 4 polyc
+119 162 125 173 128 187 curveto
+129 192 103 192 2 polyc
+85 192 72 190 64 186 curveto
+55 181 51 174 51 165 curveto
+51 158 54 152 58 148 curveto
+62 144 68 142 76 142 curveto
+89 142 101 146 110 154 curveto
+120 144 1 polyc
+113 137 105 131 96 127 curveto
+88 123 77 122 66 122 curveto
+54 122 44 125 36 132 curveto
+29 139 25 149 25 160 curveto
+25 176 32 189 45 198 curveto
+58 208 77 212 101 212 curveto
+133 212 133 213 2 polyc
+133 215 133 217 134 218 curveto
+134 219 134 220 134 221 curveto
+134 229 131 235 126 239 curveto
+120 243 112 245 100 245 curveto
+92 245 84 244 75 242 curveto
+67 240 58 237 50 233 curveto
+54 255 1 polyc
+63 258 72 261 81 262 curveto
+90 264 98 265 106 265 curveto
+124 265 137 261 146 254 curveto
+155 247 159 236 159 222 curveto
+159 219 159 216 159 213 curveto
+158 210 158 206 157 203 curveto
+248 1.00 endpath
+18 103 beginpath
+138 103 134 82 14 82 18 103 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::Lslash {
+% 0 0 200 260 bbox
+begingate
+62 260 beginpath
+97 260 75 150 137 177 146 155 70 122 52 29 179 29 173 0 11 0 31 104 3 91 -7 113 12 polyc
+37 132 62 260 2 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::Oslash {
+% 0 -12 281 283 bbox
+begingate
+28 43 beginpath
+23 52 20 62 18 71 curveto
+15 81 14 90 14 100 curveto
+14 119 18 139 25 158 curveto
+32 178 42 195 55 211 curveto
+69 229 85 242 104 251 curveto
+122 260 142 265 164 265 curveto
+163 236 1 polyc
+143 236 127 231 112 222 curveto
+97 213 84 199 73 180 curveto
+66 167 61 154 57 140 curveto
+53 126 51 113 51 99 curveto
+51 94 52 89 52 84 curveto
+53 79 54 74 56 69 curveto
+213 215 1 polyc
+208 222 201 227 192 231 curveto
+184 234 174 236 163 236 curveto
+164 265 1 polyc
+179 265 192 262 205 258 curveto
+217 254 228 247 238 238 curveto
+273 271 289 254 252 220 3 polyc
+257 211 260 202 263 192 curveto
+265 183 266 172 266 161 curveto
+266 140 263 120 256 101 curveto
+249 82 239 64 226 49 curveto
+211 30 195 17 177 8 curveto
+159 -1 139 -5 117 -5 curveto
+118 24 1 polyc
+137 24 154 28 169 38 curveto
+184 47 197 61 207 80 curveto
+214 93 220 106 224 120 curveto
+227 134 229 147 229 162 curveto
+229 168 229 174 228 179 curveto
+227 185 226 190 224 194 curveto
+66 47 1 polyc
+72 39 79 33 88 29 curveto
+97 25 107 24 118 24 curveto
+117 -5 1 polyc
+101 -5 87 -3 74 2 curveto
+61 7 51 14 42 24 curveto
+3 -11 -12 6 28 43 3 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::OE {
+% 0 0 382 260 bbox
+begingate
+381 260 beginpath
+375 230 246 230 231 153 355 153 349 124 225 124 207 30 339 30 333 0 144 0 10 polyc
+125 0 110 1 100 3 curveto
+90 4 80 7 71 11 curveto
+53 20 39 31 30 46 curveto
+21 61 16 80 16 101 curveto
+16 126 22 149 32 170 curveto
+43 192 59 210 79 226 curveto
+93 237 110 246 130 252 curveto
+138 224 1 polyc
+123 219 111 213 101 204 curveto
+85 192 73 177 65 159 curveto
+57 142 53 122 53 101 curveto
+53 78 61 60 75 48 curveto
+90 36 112 30 141 30 curveto
+149 30 172 30 211 230 190 230 4 polyc
+171 230 153 228 138 224 curveto
+130 252 1 polyc
+151 257 174 260 200 260 curveto
+381 260 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::ordmasc {
+% 0 81 168 184 bbox
+begingate
+108 265 beginpath
+125 265 139 260 149 250 curveto
+160 240 165 226 165 210 curveto
+165 184 157 163 142 146 curveto
+126 130 107 122 83 122 curveto
+87 142 1 polyc
+101 142 113 148 123 160 curveto
+132 172 137 187 137 205 curveto
+137 218 134 228 129 235 curveto
+123 241 114 245 103 245 curveto
+90 245 78 238 68 226 curveto
+58 214 53 199 53 181 curveto
+53 168 56 159 62 152 curveto
+68 145 76 142 87 142 curveto
+83 122 1 polyc
+66 122 52 127 42 137 curveto
+32 148 26 162 26 180 curveto
+26 188 28 195 30 203 curveto
+32 211 35 218 40 226 curveto
+47 238 56 248 68 254 curveto
+81 261 94 265 108 265 curveto
+248 1.00 endpath
+18 103 beginpath
+138 103 134 82 14 82 18 103 4 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::ae {
+% 0 -6 355 205 bbox
+begingate
+56 186 beginpath
+68 191 79 194 91 196 curveto
+103 199 114 200 125 200 curveto
+141 200 155 197 166 192 curveto
+177 187 185 179 190 168 curveto
+200 178 211 186 224 192 curveto
+237 197 251 200 267 200 curveto
+289 200 306 193 320 180 curveto
+333 167 339 149 339 127 curveto
+339 121 339 116 338 109 curveto
+337 103 336 97 335 90 curveto
+186 90 192 115 307 115 3 polyc
+307 117 308 119 308 121 curveto
+308 123 308 125 308 127 curveto
+308 141 304 152 296 160 curveto
+287 168 276 173 262 173 curveto
+246 173 232 168 220 158 curveto
+207 147 198 133 192 115 curveto
+186 90 1 polyc
+185 85 185 82 184 79 curveto
+184 77 184 75 184 73 curveto
+184 57 189 44 199 35 curveto
+209 27 223 22 241 22 curveto
+255 22 268 24 281 27 curveto
+293 30 305 35 315 41 curveto
+309 9 1 polyc
+298 4 286 1 273 -2 curveto
+261 -4 249 -5 236 -5 curveto
+217 -5 200 -2 187 5 curveto
+174 12 164 22 158 35 curveto
+146 21 133 11 121 5 curveto
+108 -2 94 -5 79 -5 curveto
+58 -5 43 0 31 9 curveto
+20 19 15 32 15 49 curveto
+15 72 24 90 42 103 curveto
+60 117 85 123 117 123 curveto
+162 123 157 98 125 98 3 polyc
+99 98 79 95 67 88 curveto
+54 80 48 70 48 55 curveto
+48 45 51 37 57 31 curveto
+64 25 73 22 84 22 curveto
+102 22 117 28 130 41 curveto
+143 53 151 70 156 91 curveto
+157 98 162 123 163 132 3 polyc
+164 133 164 134 164 135 curveto
+164 136 164 138 164 140 curveto
+164 150 160 158 151 164 curveto
+143 170 131 173 116 173 curveto
+106 173 95 171 84 169 curveto
+73 166 62 162 50 157 curveto
+56 186 1 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::onesup {
+% 0 116 143 146 bbox
+begingate
+27 135 beginpath
+63 135 83 242 44 235 47 255 87 262 113 262 88 135 124 135 120 116 24 116 27 135 11 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::lslash {
+% 0 0 102 271 bbox
+begingate
+68 271 beginpath
+100 271 80 165 104 177 113 156 75 138 47 0 15 0 39 122 15 111 6 132 44 149 68 271 12 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::osl {
+% 0 -17 218 227 bbox
+begingate
+27 30 beginpath
+23 36 21 42 19 49 curveto
+17 57 16 65 16 73 curveto
+16 88 19 102 23 117 curveto
+28 132 34 144 41 154 curveto
+52 170 65 181 79 189 curveto
+93 196 110 200 128 200 curveto
+124 173 1 polyc
+103 173 85 163 71 145 curveto
+57 126 50 102 50 73 curveto
+50 68 50 64 50 61 curveto
+50 59 51 57 51 55 curveto
+157 161 1 polyc
+153 165 148 168 142 170 curveto
+137 172 131 173 124 173 curveto
+128 200 1 polyc
+138 200 147 198 156 195 curveto
+164 192 172 188 179 182 curveto
+207 210 222 195 192 165 3 polyc
+195 159 198 152 199 145 curveto
+201 138 202 130 202 122 curveto
+202 108 200 93 195 78 curveto
+190 63 184 51 177 41 curveto
+166 25 153 14 139 6 curveto
+125 -1 109 -5 91 -5 curveto
+94 22 1 polyc
+116 22 134 32 148 51 curveto
+162 70 169 94 169 125 curveto
+169 129 169 133 168 135 curveto
+168 137 168 139 167 141 curveto
+61 35 1 polyc
+66 30 71 27 76 25 curveto
+81 23 87 22 94 22 curveto
+91 -5 1 polyc
+80 -5 71 -4 63 0 curveto
+54 3 46 7 40 13 curveto
+10 -16 -5 -2 27 30 3 polyc
+248 1.00 endpath
+endgate
+} def
+
+/X15::oe {
+% 0 -6 367 205 bbox
+begingate
+347 90 beginpath
+198 90 204 115 319 115 3 polyc
+319 117 319 119 320 121 curveto
+320 123 320 125 320 127 curveto
+320 141 316 152 307 160 curveto
+299 168 288 173 274 173 curveto
+258 173 243 168 231 158 curveto
+219 147 210 133 204 115 curveto
+198 90 1 polyc
+197 87 197 84 197 81 curveto
+196 78 196 75 196 73 curveto
+196 57 201 44 211 35 curveto
+221 27 235 22 253 22 curveto
+267 22 280 24 293 27 curveto
+305 30 317 35 327 41 curveto
+321 9 1 polyc
+309 4 298 1 285 -1 curveto
+273 -4 261 -5 248 -5 curveto
+229 -5 213 -2 200 5 curveto
+187 11 177 20 172 31 curveto
+160 19 148 10 134 4 curveto
+121 -2 106 -5 91 -5 curveto
+68 -5 50 2 37 16 curveto
+23 29 16 48 16 70 curveto
+16 86 19 101 23 116 curveto
+27 131 33 144 41 154 curveto
+53 170 65 181 80 189 curveto
+94 196 110 200 128 200 curveto
+124 173 1 polyc
+112 173 101 170 92 164 curveto
+83 159 74 150 67 138 curveto
+61 130 57 120 54 109 curveto
+51 98 50 87 50 75 curveto
+50 57 53 44 61 35 curveto
+68 26 79 22 94 22 curveto
+116 22 133 31 148 50 curveto
+162 69 169 92 169 121 curveto
+169 138 165 151 158 160 curveto
+150 168 139 173 124 173 curveto
+128 200 1 polyc
+143 200 156 196 168 190 curveto
+179 183 188 173 194 161 curveto
+206 174 219 183 233 190 curveto
+247 196 262 200 278 200 curveto
+301 200 318 193 331 180 curveto
+344 167 351 149 351 127 curveto
+351 121 351 116 350 109 curveto
+349 103 348 97 347 90 curveto
+248 1.00 endpath
+endgate
+} def
+
+/X15::sset {
+% 0 -6 225 277 bbox
+begingate
+55 198 beginpath
+60 221 70 239 85 252 curveto
+100 265 119 271 142 271 curveto
+162 271 179 266 191 255 curveto
+204 244 210 230 210 213 curveto
+210 210 210 207 210 203 curveto
+209 200 209 196 208 192 curveto
+189 191 174 186 163 178 curveto
+151 171 145 161 145 150 curveto
+145 145 146 141 149 137 curveto
+151 132 155 128 161 124 curveto
+169 117 1 polyc
+183 106 193 97 197 89 curveto
+202 82 204 73 204 64 curveto
+204 44 196 27 180 14 curveto
+164 1 143 -5 118 -5 curveto
+109 -5 101 -4 93 -3 curveto
+85 -1 77 1 69 3 curveto
+75 32 1 polyc
+82 29 90 26 98 24 curveto
+106 23 115 22 123 22 curveto
+137 22 149 25 158 32 curveto
+167 38 171 47 171 57 curveto
+171 63 170 68 167 72 curveto
+164 77 158 83 149 91 curveto
+141 98 1 polyc
+129 108 122 116 118 122 curveto
+114 128 112 136 112 143 curveto
+112 158 118 171 130 183 curveto
+143 195 159 203 179 207 curveto
+179 208 179 209 180 210 curveto
+180 211 180 213 180 215 curveto
+180 224 176 231 170 236 curveto
+163 242 154 244 143 244 curveto
+127 244 115 240 106 232 curveto
+96 225 90 213 87 197 curveto
+49 0 17 0 55 198 3 polyc
+248 1.00 endpath
+endgate
+} def
+
+% EndLib

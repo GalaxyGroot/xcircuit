@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     Cousine
+file:     cousine.lps
+family:   Cousine
+weight:   normal
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::space X09::exclam X09::nullchar X09::nullchar 
+X09::dollar X09::percent X09::ampersand X09::nullchar X09::nullchar X09::nullchar 
+X09::asterisk X09::plus X09::comma X09::nullchar X09::period X09::slash 
+X09::zero X09::one X09::two X09::three X09::four X09::five 
+X09::six X09::seven X09::eight X09::nine X09::colon X09::nullchar 
+X09::less X09::equal X09::nullchar X09::question X09::at X09::A 
+X09::B X09::C X09::D X09::E X09::F X09::G 
+X09::H X09::I X09::J X09::K X09::L X09::M 
+X09::N X09::O X09::P X09::Q X09::R X09::S 
+X09::T X09::U X09::V X09::W X09::X X09::Y 
+X09::Z X09::nullchar X09::backslash X09::nullchar X09::nullchar X09::underscore 
+X09::nullchar X09::a X09::b X09::c X09::d X09::e 
+X09::f X09::g X09::h X09::i X09::j X09::k 
+X09::l X09::m X09::n X09::o X09::p X09::q 
+X09::r X09::s X09::t X09::u X09::v X09::w 
+X09::x X09::y X09::z X09::nullchar X09::nullchar X09::nullchar 
+X09::tilde X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::cent X09::nullchar X09::nullchar X09::yen X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::bullet X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::grave X09::acute X09::nullchar X09::nullchar X09::bar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::cedilla 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::emdash X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::nullchar X09::nullchar X09::AE X09::nullchar X09::ordfem 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::nullchar X09::Oslash 
+X09::OE X09::ordmasc X09::nullchar X09::nullchar X09::nullchar X09::nullchar 
+X09::nullchar X09::ae X09::nullchar X09::nullchar X09::nullchar X09::onesup 
+X09::nullchar X09::nullchar X09::nullchar X09::osl X09::oe X09::sset 
+X09::nullchar X09::nullchar X09::nullchar X09::nullchar 

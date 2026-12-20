@@ -1,0 +1,24 @@
+Extra vector fonts (converted to XCircuit glyph libraries by tools/fonts/ttf2xcfont.py)
+
+XCSans, XCSerif           from Liberation Fonts 2.x (Sans, Serif)
+    SIL Open Font License 1.1. Digitized data copyright (c) 2010 Google Corporation;
+    copyright Red Hat, Inc. Renamed because "Liberation" is a Reserved Font Name.
+    https://github.com/liberationfonts/liberation-fonts
+
+Cousine                   Cousine (Google / Steve Matteson)
+    Apache License 2.0 (Bold, Italic, BoldItalic) and SIL OFL 1.1 (Regular).
+    https://fonts.google.com/specimen/Cousine
+
+DejaVu-Sans               from DejaVu Fonts
+    Bitstream Vera license / DejaVu changes are public domain.
+    https://dejavu-fonts.github.io/
+
+AVHershey-Simplex         "AV Hershey" by Stewart C. Russell (scruss.com), 2016
+    Dual-licensed CC0 / WTFPL. Derived from Allen V. Hershey's stroke coordinates
+    ("Calligraphy for Computers", US Naval Weapons Laboratory, 1967).
+
+Full license texts are in the licenses/ folder:
+  LICENSE-Liberation-OFL-1.1.txt  (XCSans, XCSerif; also the SIL OFL text)
+  LICENSE-Apache-2.0.txt          (Cousine)
+  LICENSE-DejaVu.txt              (DejaVu-Sans)
+  LICENSE-CC0-1.0.txt             (AVHershey-Simplex)

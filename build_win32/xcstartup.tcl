@@ -38,6 +38,31 @@ if {[catch {set XCOps(fontoverride)}]} {
   loadfont helveticaiso5.xfe
   loadfont times_roman_cyrillic.xfe
   loadfont courier_cyrillic.xfe
+
+  # Extra vector fonts (XCSans/XCSerif/Cousine/DejaVu/AV Hershey); see fonts/FONTS-LICENSES.txt
+  # They are loaded in the background after the window is up, one font per timer
+  # tick (regular styles first), so startup is not slowed down.  A drawing that
+  # uses one of these fonts loads it on demand anyway.
+  if {![catch {open [file join ${XCIRCUIT_LIB_DIR} fonts extra_fonts.txt]} fd]} {
+    set xfl {}
+    foreach xf [split [read $fd] "\n"] {
+      set xf [string trim $xf]
+      if {$xf ne ""} {lappend xfl $xf}
+    }
+    close $fd
+    set XCOps(extrafonts) {}
+    foreach xf $xfl {if {![regexp {_(bold|italic)} $xf]} {lappend XCOps(extrafonts) $xf}}
+    foreach xf $xfl {if {[regexp {_(bold|italic)} $xf]} {lappend XCOps(extrafonts) $xf}}
+    proc xcircuit::loadextrafont {} {
+      global XCOps
+      if {![info exists XCOps(extrafonts)] || [llength $XCOps(extrafonts)] == 0} return
+      set f [lindex $XCOps(extrafonts) 0]
+      set XCOps(extrafonts) [lrange $XCOps(extrafonts) 1 end]
+      catch {xcircuit::loadfont $f}
+      after 80 xcircuit::loadextrafont
+    }
+    after 2000 xcircuit::loadextrafont
+  }
   loadfont helvetica_cyrillic.xfe
 }
 

@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     Cousine-Bold
+file:     cousine_bold.lps
+family:   Cousine
+weight:   bold
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::space X10::exclam X10::nullchar X10::nullchar 
+X10::dollar X10::percent X10::ampersand X10::nullchar X10::nullchar X10::nullchar 
+X10::asterisk X10::plus X10::comma X10::minus X10::period X10::slash 
+X10::zero X10::one X10::two X10::three X10::four X10::five 
+X10::six X10::seven X10::eight X10::nine X10::colon X10::nullchar 
+X10::less X10::equal X10::nullchar X10::question X10::at X10::A 
+X10::B X10::C X10::D X10::E X10::F X10::G 
+X10::H X10::I X10::J X10::K X10::L X10::M 
+X10::N X10::O X10::P X10::Q X10::R X10::S 
+X10::T X10::U X10::V X10::W X10::X X10::Y 
+X10::Z X10::nullchar X10::backslash X10::nullchar X10::nullchar X10::underscore 
+X10::nullchar X10::a X10::b X10::c X10::d X10::e 
+X10::f X10::g X10::h X10::i X10::j X10::k 
+X10::l X10::m X10::n X10::o X10::p X10::q 
+X10::r X10::s X10::t X10::u X10::v X10::w 
+X10::x X10::y X10::z X10::nullchar X10::nullchar X10::nullchar 
+X10::tilde X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::cent X10::nullchar X10::nullchar X10::yen X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::fi X10::fl X10::nullchar X10::minus X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::bullet X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::grave X10::acute X10::nullchar X10::nullchar X10::bar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::cedilla 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::emdash X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::nullchar X10::nullchar X10::AE X10::nullchar X10::ordfem 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar X10::Lslash X10::Oslash 
+X10::OE X10::ordmasc X10::nullchar X10::nullchar X10::nullchar X10::nullchar 
+X10::nullchar X10::ae X10::nullchar X10::nullchar X10::nullchar X10::onesup 
+X10::nullchar X10::nullchar X10::lslash X10::osl X10::oe X10::sset 
+X10::nullchar X10::nullchar X10::nullchar X10::nullchar 

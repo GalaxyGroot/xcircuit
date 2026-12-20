@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     DejaVu-Sans-Bold
+file:     dejavu_sans_bold.lps
+family:   DejaVu-Sans
+weight:   bold
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::space X14::exclam X14::nullchar X14::nullchar 
+X14::dollar X14::percent X14::ampersand X14::nullchar X14::nullchar X14::nullchar 
+X14::asterisk X14::plus X14::comma X14::minus X14::period X14::slash 
+X14::zero X14::one X14::two X14::three X14::four X14::five 
+X14::six X14::seven X14::eight X14::nine X14::colon X14::nullchar 
+X14::less X14::equal X14::nullchar X14::question X14::at X14::A 
+X14::B X14::C X14::D X14::E X14::F X14::G 
+X14::H X14::I X14::J X14::K X14::L X14::M 
+X14::N X14::O X14::P X14::Q X14::R X14::S 
+X14::T X14::U X14::V X14::W X14::X X14::Y 
+X14::Z X14::nullchar X14::backslash X14::nullchar X14::nullchar X14::underscore 
+X14::nullchar X14::a X14::b X14::c X14::d X14::e 
+X14::f X14::g X14::h X14::i X14::j X14::k 
+X14::l X14::m X14::n X14::o X14::p X14::q 
+X14::r X14::s X14::t X14::u X14::v X14::w 
+X14::x X14::y X14::z X14::nullchar X14::nullchar X14::nullchar 
+X14::tilde X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::cent X14::nullchar X14::nullchar X14::yen X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::fi X14::fl X14::nullchar X14::minus X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::bullet X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::grave X14::acute X14::nullchar X14::nullchar X14::bar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::cedilla 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::emdash X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::nullchar X14::nullchar X14::AE X14::nullchar X14::ordfem 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar X14::Lslash X14::Oslash 
+X14::OE X14::ordmasc X14::nullchar X14::nullchar X14::nullchar X14::nullchar 
+X14::nullchar X14::ae X14::nullchar X14::nullchar X14::nullchar X14::onesup 
+X14::nullchar X14::nullchar X14::lslash X14::osl X14::oe X14::sset 
+X14::nullchar X14::nullchar X14::nullchar X14::nullchar 

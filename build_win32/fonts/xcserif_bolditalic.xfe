@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     XCSerif-BoldItalic
+file:     xcserif_bolditalic.lps
+family:   XCSerif
+weight:   bold
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::space X08::exclam X08::nullchar X08::nullchar 
+X08::dollar X08::percent X08::ampersand X08::nullchar X08::nullchar X08::nullchar 
+X08::asterisk X08::plus X08::comma X08::minus X08::period X08::slash 
+X08::zero X08::one X08::two X08::three X08::four X08::five 
+X08::six X08::seven X08::eight X08::nine X08::colon X08::nullchar 
+X08::less X08::equal X08::nullchar X08::question X08::at X08::A 
+X08::B X08::C X08::D X08::E X08::F X08::G 
+X08::H X08::I X08::J X08::K X08::L X08::M 
+X08::N X08::O X08::P X08::Q X08::R X08::S 
+X08::T X08::U X08::V X08::W X08::X X08::Y 
+X08::Z X08::nullchar X08::backslash X08::nullchar X08::nullchar X08::underscore 
+X08::nullchar X08::a X08::b X08::c X08::d X08::e 
+X08::f X08::g X08::h X08::i X08::j X08::k 
+X08::l X08::m X08::n X08::o X08::p X08::q 
+X08::r X08::s X08::t X08::u X08::v X08::w 
+X08::x X08::y X08::z X08::nullchar X08::nullchar X08::nullchar 
+X08::tilde X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::cent X08::nullchar X08::nullchar X08::yen X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::fi X08::fl X08::nullchar X08::minus X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::bullet X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::grave X08::acute X08::nullchar X08::nullchar X08::bar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::cedilla 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::emdash X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::nullchar X08::nullchar X08::AE X08::nullchar X08::ordfem 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar X08::Lslash X08::Oslash 
+X08::OE X08::ordmasc X08::nullchar X08::nullchar X08::nullchar X08::nullchar 
+X08::nullchar X08::ae X08::nullchar X08::nullchar X08::nullchar X08::onesup 
+X08::nullchar X08::nullchar X08::lslash X08::osl X08::oe X08::sset 
+X08::nullchar X08::nullchar X08::nullchar X08::nullchar 

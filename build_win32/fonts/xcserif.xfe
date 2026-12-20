@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     XCSerif
+file:     xcserif.lps
+family:   XCSerif
+weight:   normal
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::space X05::exclam X05::nullchar X05::nullchar 
+X05::dollar X05::percent X05::ampersand X05::nullchar X05::nullchar X05::nullchar 
+X05::asterisk X05::plus X05::comma X05::minus X05::period X05::slash 
+X05::zero X05::one X05::two X05::three X05::four X05::five 
+X05::six X05::seven X05::eight X05::nine X05::colon X05::nullchar 
+X05::less X05::equal X05::nullchar X05::question X05::at X05::A 
+X05::B X05::C X05::D X05::E X05::F X05::G 
+X05::H X05::I X05::J X05::K X05::L X05::M 
+X05::N X05::O X05::P X05::Q X05::R X05::S 
+X05::T X05::U X05::V X05::W X05::X X05::Y 
+X05::Z X05::nullchar X05::backslash X05::nullchar X05::nullchar X05::underscore 
+X05::nullchar X05::a X05::b X05::c X05::d X05::e 
+X05::f X05::g X05::h X05::i X05::j X05::k 
+X05::l X05::m X05::n X05::o X05::p X05::q 
+X05::r X05::s X05::t X05::u X05::v X05::w 
+X05::x X05::y X05::z X05::nullchar X05::nullchar X05::nullchar 
+X05::tilde X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::cent X05::nullchar X05::nullchar X05::yen X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::fi X05::fl X05::nullchar X05::minus X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::bullet X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::grave X05::acute X05::nullchar X05::nullchar X05::bar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::cedilla 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::emdash X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::nullchar X05::nullchar X05::AE X05::nullchar X05::ordfem 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar X05::Lslash X05::Oslash 
+X05::OE X05::ordmasc X05::nullchar X05::nullchar X05::nullchar X05::nullchar 
+X05::nullchar X05::ae X05::nullchar X05::nullchar X05::nullchar X05::onesup 
+X05::nullchar X05::nullchar X05::lslash X05::osl X05::oe X05::sset 
+X05::nullchar X05::nullchar X05::nullchar X05::nullchar 

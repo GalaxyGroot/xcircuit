@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     XCSans-Italic
+file:     xcsans_italic.lps
+family:   XCSans
+weight:   normal
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::space X03::exclam X03::nullchar X03::nullchar 
+X03::dollar X03::percent X03::ampersand X03::nullchar X03::nullchar X03::nullchar 
+X03::asterisk X03::plus X03::comma X03::minus X03::period X03::slash 
+X03::zero X03::one X03::two X03::three X03::four X03::five 
+X03::six X03::seven X03::eight X03::nine X03::colon X03::nullchar 
+X03::less X03::equal X03::nullchar X03::question X03::at X03::A 
+X03::B X03::C X03::D X03::E X03::F X03::G 
+X03::H X03::I X03::J X03::K X03::L X03::M 
+X03::N X03::O X03::P X03::Q X03::R X03::S 
+X03::T X03::U X03::V X03::W X03::X X03::Y 
+X03::Z X03::nullchar X03::backslash X03::nullchar X03::nullchar X03::underscore 
+X03::nullchar X03::a X03::b X03::c X03::d X03::e 
+X03::f X03::g X03::h X03::i X03::j X03::k 
+X03::l X03::m X03::n X03::o X03::p X03::q 
+X03::r X03::s X03::t X03::u X03::v X03::w 
+X03::x X03::y X03::z X03::nullchar X03::nullchar X03::nullchar 
+X03::tilde X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::cent X03::nullchar X03::nullchar X03::yen X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::fi X03::fl X03::nullchar X03::minus X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::bullet X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::grave X03::acute X03::nullchar X03::nullchar X03::bar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::cedilla 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::emdash X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::nullchar X03::nullchar X03::AE X03::nullchar X03::ordfem 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar X03::Lslash X03::Oslash 
+X03::OE X03::ordmasc X03::nullchar X03::nullchar X03::nullchar X03::nullchar 
+X03::nullchar X03::ae X03::nullchar X03::nullchar X03::nullchar X03::onesup 
+X03::nullchar X03::nullchar X03::lslash X03::osl X03::oe X03::sset 
+X03::nullchar X03::nullchar X03::nullchar X03::nullchar 

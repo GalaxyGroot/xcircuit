@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     AVHershey-Simplex
+file:     avhershey_simplex.lps
+family:   AVHershey-Simplex
+weight:   normal
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::space X17::exclam X17::nullchar X17::nullchar 
+X17::dollar X17::nullchar X17::ampersand X17::nullchar X17::nullchar X17::nullchar 
+X17::asterisk X17::plus X17::comma X17::nullchar X17::period X17::slash 
+X17::zero X17::one X17::two X17::three X17::four X17::five 
+X17::six X17::seven X17::eight X17::nine X17::colon X17::nullchar 
+X17::nullchar X17::equal X17::nullchar X17::question X17::at X17::A 
+X17::B X17::C X17::D X17::E X17::F X17::G 
+X17::H X17::I X17::J X17::K X17::L X17::M 
+X17::N X17::O X17::P X17::Q X17::R X17::S 
+X17::T X17::U X17::V X17::W X17::X X17::Y 
+X17::Z X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::a X17::b X17::c X17::d X17::e 
+X17::f X17::g X17::h X17::i X17::j X17::k 
+X17::l X17::m X17::n X17::o X17::p X17::q 
+X17::r X17::s X17::t X17::u X17::v X17::w 
+X17::x X17::y X17::z X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::bar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar X17::nullchar 
+X17::nullchar X17::nullchar X17::nullchar X17::nullchar 

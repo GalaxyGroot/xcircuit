@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     Cousine-Italic
+file:     cousine_italic.lps
+family:   Cousine
+weight:   normal
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::space X11::exclam X11::nullchar X11::nullchar 
+X11::dollar X11::percent X11::ampersand X11::nullchar X11::nullchar X11::nullchar 
+X11::asterisk X11::plus X11::comma X11::minus X11::period X11::slash 
+X11::zero X11::one X11::two X11::three X11::four X11::five 
+X11::six X11::seven X11::eight X11::nine X11::colon X11::nullchar 
+X11::less X11::equal X11::nullchar X11::question X11::at X11::A 
+X11::B X11::C X11::D X11::E X11::F X11::G 
+X11::H X11::I X11::J X11::K X11::L X11::M 
+X11::N X11::O X11::P X11::Q X11::R X11::S 
+X11::T X11::U X11::V X11::W X11::X X11::Y 
+X11::Z X11::nullchar X11::backslash X11::nullchar X11::nullchar X11::underscore 
+X11::nullchar X11::a X11::b X11::c X11::d X11::e 
+X11::f X11::g X11::h X11::i X11::j X11::k 
+X11::l X11::m X11::n X11::o X11::p X11::q 
+X11::r X11::s X11::t X11::u X11::v X11::w 
+X11::x X11::y X11::z X11::nullchar X11::nullchar X11::nullchar 
+X11::tilde X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::cent X11::nullchar X11::nullchar X11::yen X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::fi X11::fl X11::nullchar X11::minus X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::bullet X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::grave X11::acute X11::nullchar X11::nullchar X11::bar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::cedilla 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::emdash X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::nullchar X11::nullchar X11::AE X11::nullchar X11::ordfem 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar X11::Lslash X11::Oslash 
+X11::OE X11::ordmasc X11::nullchar X11::nullchar X11::nullchar X11::nullchar 
+X11::nullchar X11::ae X11::nullchar X11::nullchar X11::nullchar X11::onesup 
+X11::nullchar X11::nullchar X11::lslash X11::osl X11::oe X11::sset 
+X11::nullchar X11::nullchar X11::nullchar X11::nullchar 

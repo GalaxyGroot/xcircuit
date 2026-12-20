@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     Cousine-BoldItalic
+file:     cousine_bolditalic.lps
+family:   Cousine
+weight:   bold
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::space X12::exclam X12::nullchar X12::nullchar 
+X12::dollar X12::percent X12::ampersand X12::nullchar X12::nullchar X12::nullchar 
+X12::asterisk X12::plus X12::comma X12::minus X12::period X12::slash 
+X12::zero X12::one X12::two X12::three X12::four X12::five 
+X12::six X12::seven X12::eight X12::nine X12::colon X12::nullchar 
+X12::less X12::equal X12::nullchar X12::question X12::at X12::A 
+X12::B X12::C X12::D X12::E X12::F X12::G 
+X12::H X12::I X12::J X12::K X12::L X12::M 
+X12::N X12::O X12::P X12::Q X12::R X12::S 
+X12::T X12::U X12::V X12::W X12::X X12::Y 
+X12::Z X12::nullchar X12::backslash X12::nullchar X12::nullchar X12::underscore 
+X12::nullchar X12::a X12::b X12::c X12::d X12::e 
+X12::f X12::g X12::h X12::i X12::j X12::k 
+X12::l X12::m X12::n X12::o X12::p X12::q 
+X12::r X12::s X12::t X12::u X12::v X12::w 
+X12::x X12::y X12::z X12::nullchar X12::nullchar X12::nullchar 
+X12::tilde X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::cent X12::nullchar X12::nullchar X12::yen X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::fi X12::fl X12::nullchar X12::minus X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::bullet X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::grave X12::acute X12::nullchar X12::nullchar X12::bar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::cedilla 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::emdash X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::nullchar X12::nullchar X12::AE X12::nullchar X12::ordfem 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar X12::Lslash X12::Oslash 
+X12::OE X12::ordmasc X12::nullchar X12::nullchar X12::nullchar X12::nullchar 
+X12::nullchar X12::ae X12::nullchar X12::nullchar X12::nullchar X12::onesup 
+X12::nullchar X12::nullchar X12::lslash X12::osl X12::oe X12::sset 
+X12::nullchar X12::nullchar X12::nullchar X12::nullchar 

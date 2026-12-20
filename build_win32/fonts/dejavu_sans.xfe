@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     DejaVu-Sans
+file:     dejavu_sans.lps
+family:   DejaVu-Sans
+weight:   normal
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::space X13::exclam X13::nullchar X13::nullchar 
+X13::dollar X13::percent X13::ampersand X13::nullchar X13::nullchar X13::nullchar 
+X13::asterisk X13::plus X13::comma X13::minus X13::period X13::slash 
+X13::zero X13::one X13::two X13::three X13::four X13::five 
+X13::six X13::seven X13::eight X13::nine X13::colon X13::nullchar 
+X13::less X13::equal X13::nullchar X13::question X13::at X13::A 
+X13::B X13::C X13::D X13::E X13::F X13::G 
+X13::H X13::I X13::J X13::K X13::L X13::M 
+X13::N X13::O X13::P X13::Q X13::R X13::S 
+X13::T X13::U X13::V X13::W X13::X X13::Y 
+X13::Z X13::nullchar X13::backslash X13::nullchar X13::nullchar X13::underscore 
+X13::nullchar X13::a X13::b X13::c X13::d X13::e 
+X13::f X13::g X13::h X13::i X13::j X13::k 
+X13::l X13::m X13::n X13::o X13::p X13::q 
+X13::r X13::s X13::t X13::u X13::v X13::w 
+X13::x X13::y X13::z X13::nullchar X13::nullchar X13::nullchar 
+X13::tilde X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::cent X13::nullchar X13::nullchar X13::yen X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::fi X13::fl X13::nullchar X13::minus X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::bullet X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::grave X13::acute X13::nullchar X13::nullchar X13::bar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::cedilla 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::emdash X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::nullchar X13::nullchar X13::AE X13::nullchar X13::ordfem 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar X13::Lslash X13::Oslash 
+X13::OE X13::ordmasc X13::nullchar X13::nullchar X13::nullchar X13::nullchar 
+X13::nullchar X13::ae X13::nullchar X13::nullchar X13::nullchar X13::onesup 
+X13::nullchar X13::nullchar X13::lslash X13::osl X13::oe X13::sset 
+X13::nullchar X13::nullchar X13::nullchar X13::nullchar 

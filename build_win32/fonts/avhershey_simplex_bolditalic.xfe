@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     AVHershey-Simplex-BoldItalic
+file:     avhershey_simplex_bolditalic.lps
+family:   AVHershey-Simplex
+weight:   bold
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::space X20::exclam X20::nullchar X20::nullchar 
+X20::dollar X20::nullchar X20::ampersand X20::nullchar X20::nullchar X20::nullchar 
+X20::asterisk X20::plus X20::comma X20::nullchar X20::period X20::slash 
+X20::zero X20::one X20::two X20::three X20::four X20::five 
+X20::six X20::seven X20::eight X20::nine X20::colon X20::nullchar 
+X20::nullchar X20::equal X20::nullchar X20::question X20::nullchar X20::A 
+X20::B X20::C X20::D X20::E X20::F X20::G 
+X20::H X20::I X20::J X20::K X20::L X20::M 
+X20::N X20::O X20::P X20::Q X20::R X20::S 
+X20::T X20::U X20::V X20::W X20::X X20::Y 
+X20::Z X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::a X20::b X20::c X20::d X20::e 
+X20::f X20::g X20::h X20::i X20::j X20::k 
+X20::l X20::m X20::n X20::o X20::p X20::q 
+X20::r X20::s X20::t X20::u X20::v X20::w 
+X20::x X20::y X20::z X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::bar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar X20::nullchar 
+X20::nullchar X20::nullchar X20::nullchar X20::nullchar 

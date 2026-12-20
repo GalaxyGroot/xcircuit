@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     XCSans-Bold
+file:     xcsans_bold.lps
+family:   XCSans
+weight:   bold
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::space X02::exclam X02::nullchar X02::nullchar 
+X02::dollar X02::percent X02::ampersand X02::nullchar X02::nullchar X02::nullchar 
+X02::asterisk X02::plus X02::comma X02::minus X02::period X02::slash 
+X02::zero X02::one X02::two X02::three X02::four X02::five 
+X02::six X02::seven X02::eight X02::nine X02::colon X02::nullchar 
+X02::less X02::equal X02::nullchar X02::question X02::at X02::A 
+X02::B X02::C X02::D X02::E X02::F X02::G 
+X02::H X02::I X02::J X02::K X02::L X02::M 
+X02::N X02::O X02::P X02::Q X02::R X02::S 
+X02::T X02::U X02::V X02::W X02::X X02::Y 
+X02::Z X02::nullchar X02::backslash X02::nullchar X02::nullchar X02::underscore 
+X02::nullchar X02::a X02::b X02::c X02::d X02::e 
+X02::f X02::g X02::h X02::i X02::j X02::k 
+X02::l X02::m X02::n X02::o X02::p X02::q 
+X02::r X02::s X02::t X02::u X02::v X02::w 
+X02::x X02::y X02::z X02::nullchar X02::nullchar X02::nullchar 
+X02::tilde X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::cent X02::nullchar X02::nullchar X02::yen X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::fi X02::fl X02::nullchar X02::minus X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::bullet X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::grave X02::acute X02::nullchar X02::nullchar X02::bar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::cedilla 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::emdash X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::nullchar X02::nullchar X02::AE X02::nullchar X02::ordfem 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar X02::Lslash X02::Oslash 
+X02::OE X02::ordmasc X02::nullchar X02::nullchar X02::nullchar X02::nullchar 
+X02::nullchar X02::ae X02::nullchar X02::nullchar X02::nullchar X02::onesup 
+X02::nullchar X02::nullchar X02::lslash X02::osl X02::oe X02::sset 
+X02::nullchar X02::nullchar X02::nullchar X02::nullchar 

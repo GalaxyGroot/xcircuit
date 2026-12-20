@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     AVHershey-Simplex-Bold
+file:     avhershey_simplex_bold.lps
+family:   AVHershey-Simplex
+weight:   bold
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::space X18::exclam X18::nullchar X18::nullchar 
+X18::dollar X18::nullchar X18::ampersand X18::nullchar X18::nullchar X18::nullchar 
+X18::asterisk X18::plus X18::comma X18::nullchar X18::period X18::slash 
+X18::zero X18::one X18::two X18::three X18::four X18::five 
+X18::six X18::seven X18::eight X18::nine X18::colon X18::nullchar 
+X18::nullchar X18::equal X18::nullchar X18::question X18::nullchar X18::A 
+X18::B X18::C X18::D X18::E X18::F X18::G 
+X18::H X18::I X18::J X18::K X18::L X18::M 
+X18::N X18::O X18::P X18::Q X18::R X18::S 
+X18::T X18::U X18::V X18::W X18::X X18::Y 
+X18::Z X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::a X18::b X18::c X18::d X18::e 
+X18::f X18::g X18::h X18::i X18::j X18::k 
+X18::l X18::m X18::n X18::o X18::p X18::q 
+X18::r X18::s X18::t X18::u X18::v X18::w 
+X18::x X18::y X18::z X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::bar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar X18::nullchar 
+X18::nullchar X18::nullchar X18::nullchar X18::nullchar 

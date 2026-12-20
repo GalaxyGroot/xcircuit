@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     XCSerif-Bold
+file:     xcserif_bold.lps
+family:   XCSerif
+weight:   bold
+shape:    normal
+type:     drawn
+scale:    0.1
+encoding: Standard
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::space X06::exclam X06::nullchar X06::nullchar 
+X06::dollar X06::percent X06::ampersand X06::nullchar X06::nullchar X06::nullchar 
+X06::asterisk X06::plus X06::comma X06::minus X06::period X06::slash 
+X06::zero X06::one X06::two X06::three X06::four X06::five 
+X06::six X06::seven X06::eight X06::nine X06::colon X06::nullchar 
+X06::less X06::equal X06::nullchar X06::question X06::at X06::A 
+X06::B X06::C X06::D X06::E X06::F X06::G 
+X06::H X06::I X06::J X06::K X06::L X06::M 
+X06::N X06::O X06::P X06::Q X06::R X06::S 
+X06::T X06::U X06::V X06::W X06::X X06::Y 
+X06::Z X06::nullchar X06::backslash X06::nullchar X06::nullchar X06::underscore 
+X06::nullchar X06::a X06::b X06::c X06::d X06::e 
+X06::f X06::g X06::h X06::i X06::j X06::k 
+X06::l X06::m X06::n X06::o X06::p X06::q 
+X06::r X06::s X06::t X06::u X06::v X06::w 
+X06::x X06::y X06::z X06::nullchar X06::nullchar X06::nullchar 
+X06::tilde X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::cent X06::nullchar X06::nullchar X06::yen X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::fi X06::fl X06::nullchar X06::minus X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::bullet X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::grave X06::acute X06::nullchar X06::nullchar X06::bar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::cedilla 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::emdash X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::nullchar X06::nullchar X06::AE X06::nullchar X06::ordfem 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar X06::Lslash X06::Oslash 
+X06::OE X06::ordmasc X06::nullchar X06::nullchar X06::nullchar X06::nullchar 
+X06::nullchar X06::ae X06::nullchar X06::nullchar X06::nullchar X06::onesup 
+X06::nullchar X06::nullchar X06::lslash X06::osl X06::oe X06::sset 
+X06::nullchar X06::nullchar X06::nullchar X06::nullchar 

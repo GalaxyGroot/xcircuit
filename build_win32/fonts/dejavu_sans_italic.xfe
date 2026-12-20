@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     DejaVu-Sans-Italic
+file:     dejavu_sans_italic.lps
+family:   DejaVu-Sans
+weight:   normal
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::space X15::exclam X15::nullchar X15::nullchar 
+X15::dollar X15::percent X15::ampersand X15::nullchar X15::nullchar X15::nullchar 
+X15::asterisk X15::plus X15::comma X15::minus X15::period X15::slash 
+X15::zero X15::one X15::two X15::three X15::four X15::five 
+X15::six X15::seven X15::eight X15::nine X15::colon X15::nullchar 
+X15::less X15::equal X15::nullchar X15::question X15::at X15::A 
+X15::B X15::C X15::D X15::E X15::F X15::G 
+X15::H X15::I X15::J X15::K X15::L X15::M 
+X15::N X15::O X15::P X15::Q X15::R X15::S 
+X15::T X15::U X15::V X15::W X15::X X15::Y 
+X15::Z X15::nullchar X15::backslash X15::nullchar X15::nullchar X15::underscore 
+X15::nullchar X15::a X15::b X15::c X15::d X15::e 
+X15::f X15::g X15::h X15::i X15::j X15::k 
+X15::l X15::m X15::n X15::o X15::p X15::q 
+X15::r X15::s X15::t X15::u X15::v X15::w 
+X15::x X15::y X15::z X15::nullchar X15::nullchar X15::nullchar 
+X15::tilde X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::cent X15::nullchar X15::nullchar X15::yen X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::fi X15::fl X15::nullchar X15::minus X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::bullet X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::grave X15::acute X15::nullchar X15::nullchar X15::bar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::cedilla 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::emdash X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::nullchar X15::nullchar X15::AE X15::nullchar X15::ordfem 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar X15::Lslash X15::Oslash 
+X15::OE X15::ordmasc X15::nullchar X15::nullchar X15::nullchar X15::nullchar 
+X15::nullchar X15::ae X15::nullchar X15::nullchar X15::nullchar X15::onesup 
+X15::nullchar X15::nullchar X15::lslash X15::osl X15::oe X15::sset 
+X15::nullchar X15::nullchar X15::nullchar X15::nullchar 

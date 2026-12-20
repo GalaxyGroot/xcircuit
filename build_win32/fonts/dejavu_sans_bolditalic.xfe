@@ -1,0 +1,52 @@
+% XCircuit Font encoding (XFE) file
+name:     DejaVu-Sans-BoldItalic
+file:     dejavu_sans_bolditalic.lps
+family:   DejaVu-Sans
+weight:   bold
+shape:    italic
+type:     drawn
+scale:    0.1
+encoding: Standard
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::space X16::exclam X16::nullchar X16::nullchar 
+X16::dollar X16::percent X16::ampersand X16::nullchar X16::nullchar X16::nullchar 
+X16::asterisk X16::plus X16::comma X16::minus X16::period X16::slash 
+X16::zero X16::one X16::two X16::three X16::four X16::five 
+X16::six X16::seven X16::eight X16::nine X16::colon X16::nullchar 
+X16::less X16::equal X16::nullchar X16::question X16::at X16::A 
+X16::B X16::C X16::D X16::E X16::F X16::G 
+X16::H X16::I X16::J X16::K X16::L X16::M 
+X16::N X16::O X16::P X16::Q X16::R X16::S 
+X16::T X16::U X16::V X16::W X16::X X16::Y 
+X16::Z X16::nullchar X16::backslash X16::nullchar X16::nullchar X16::underscore 
+X16::nullchar X16::a X16::b X16::c X16::d X16::e 
+X16::f X16::g X16::h X16::i X16::j X16::k 
+X16::l X16::m X16::n X16::o X16::p X16::q 
+X16::r X16::s X16::t X16::u X16::v X16::w 
+X16::x X16::y X16::z X16::nullchar X16::nullchar X16::nullchar 
+X16::tilde X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::cent X16::nullchar X16::nullchar X16::yen X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::fi X16::fl X16::nullchar X16::minus X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::bullet X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::grave X16::acute X16::nullchar X16::nullchar X16::bar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::cedilla 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::emdash X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::nullchar X16::nullchar X16::AE X16::nullchar X16::ordfem 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar X16::Lslash X16::Oslash 
+X16::OE X16::ordmasc X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
+X16::nullchar X16::ae X16::nullchar X16::nullchar X16::nullchar X16::onesup 
+X16::nullchar X16::nullchar X16::lslash X16::osl X16::oe X16::sset 
+X16::nullchar X16::nullchar X16::nullchar X16::nullchar 
