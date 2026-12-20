@@ -4,6 +4,12 @@
 XC_HOME=$(dirname "$(readlink -f "$0")")
 XCIRCUIT_LIB_DIR=$XC_HOME
 export XCIRCUIT_LIB_DIR
+# This package is built for one CPU type (file ARCH); say so if it does not match
+if [ -f "$XC_HOME/ARCH" ] && [ "$(cat "$XC_HOME/ARCH")" != "$(uname -m)" ]; then
+  echo "xcircuit: this package is for $(cat "$XC_HOME/ARCH"), but this computer is $(uname -m)." >&2
+  echo "  Download the XCircuit-<version>-linux-$(uname -m).tar.gz package instead." >&2
+  exit 1
+fi
 # Report missing shared libraries up front, with the install command
 if command -v ldd >/dev/null 2>&1; then
   MISSING=$(ldd "$XC_HOME/xcircuit.so" 2>/dev/null | awk '/not found/ {print $1}')

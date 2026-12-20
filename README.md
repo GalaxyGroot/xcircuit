@@ -50,8 +50,11 @@ sudo apt install tk8.6 libcairo2   # Debian, Ubuntu
 sudo dnf install tk cairo          # Fedora
 sudo pacman -S tk cairo            # Arch
 
-# 2. Download XCircuit-<version>-linux-x86_64.tar.gz, then extract it
-tar xzf XCircuit-3.11.02-linux-x86_64.tar.gz
+# 2. Check your CPU type, then download the matching file:
+#    x86_64  -> XCircuit-<version>-linux-x86_64.tar.gz (Intel/AMD PCs)
+#    aarch64 -> XCircuit-<version>-linux-aarch64.tar.gz (ARM: Raspberry Pi, VMs on Apple Silicon)
+uname -m
+tar xzf XCircuit-3.11.02-linux-$(uname -m).tar.gz
 
 # 3. Start XCircuit
 cd xcircuit-3.11.02-linux

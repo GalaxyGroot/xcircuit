@@ -5,6 +5,7 @@
 set -e
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 VER=${1:?version}
+ARCH=$(uname -m)
 W=$ROOT/_work/linux
 rm -rf "$W"; mkdir -p "$W" "$ROOT/dist"
 mkdir -p "$W/src"; cp -r "$ROOT/src/." "$W/src/"
@@ -18,7 +19,8 @@ S=$ROOT/_work/pkg/xcircuit-$VER-linux
 rm -rf "$ROOT/_work/pkg"; mkdir -p "$S"
 . "$ROOT/scripts/overlay_common.sh"; overlay_shared "$S"
 cp "$SO" "$S/xcircuit.so"
+echo "$ARCH" > "$S/ARCH"
 install -m755 "$ROOT/platform/linux/xcircuit" "$S/xcircuit"
 cd "$ROOT/_work/pkg"
-tar czf "$ROOT/dist/XCircuit-$VER-linux-x86_64.tar.gz" "xcircuit-$VER-linux"
-echo "wrote dist/XCircuit-$VER-linux-x86_64.tar.gz"
+tar czf "$ROOT/dist/XCircuit-$VER-linux-$ARCH.tar.gz" "xcircuit-$VER-linux"
+echo "wrote dist/XCircuit-$VER-linux-$ARCH.tar.gz"

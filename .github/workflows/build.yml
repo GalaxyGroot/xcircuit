@@ -47,7 +47,13 @@ jobs:
           path: dist/*.zip
 
   linux:
-    runs-on: ubuntu-22.04
+    strategy:
+      matrix:
+        include:
+          - {os: ubuntu-22.04,     arch: x86_64,  experimental: false}
+          - {os: ubuntu-22.04-arm, arch: aarch64, experimental: true}
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.experimental }}
     steps:
       - uses: actions/checkout@v4
       - name: Dependencies
@@ -62,7 +68,7 @@ jobs:
       - run: bash scripts/build_linux.sh "${{ steps.v.outputs.ver }}"
       - uses: actions/upload-artifact@v4
         with:
-          name: linux
+          name: linux-${{ matrix.arch }}
           path: dist/*.tar.gz
 
   macos:
