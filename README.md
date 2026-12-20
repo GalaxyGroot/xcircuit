@@ -35,5 +35,6 @@ Push a tag such as `v3.11.01` and the workflow attaches these to a GitHub Releas
 - `XCircuit-<ver>-win32.zip` - unzip and run `xcircuit.bat` (32-bit, runs on 64-bit Windows).
 - `XCircuit-<ver>-linux-x86_64.tar.gz` - extract and run `./xcircuit`; needs Tk 8.6
   (`apt install tk8.6`).
-- `XCircuit-<ver>-macos-arm64.zip` - **experimental**. The app bundle is ad-hoc signed,
-  not notarized: right-click, Open the first time.
+- `XCircuit-<ver>-macos-arm64.zip` - **experimental**. An X11 app: install
+  [XQuartz](https://www.xquartz.org) first. The app bundle is ad-hoc signed, not
+  notarized: right-click, Open the first time.

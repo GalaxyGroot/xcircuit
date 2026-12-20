@@ -71,7 +71,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Dependencies
-        run: brew install tcl-tk@8 autoconf libx11 libxt libxpm xorgproto
+        run: brew install autoconf libx11 libxt libxpm xorgproto dylibbundler
       - name: Version
         id: v
         run: |

@@ -6,5 +6,10 @@ XCIRCUIT_LIB_DIR=$RES/xcircuit
 TCL_LIBRARY=$RES/tcltk/lib/tcl8.6
 TK_LIBRARY=$RES/tcltk/lib/tk8.6
 export XCIRCUIT_LIB_DIR TCL_LIBRARY TK_LIBRARY
+# XCircuit is an X11 program: start XQuartz if it is installed and not yet running
+if [ -z "$DISPLAY" ]; then
+  if [ -d /Applications/Utilities/XQuartz.app ] || [ -d /opt/X11 ]; then open -a XQuartz; sleep 3; DISPLAY=:0; export DISPLAY
+  else osascript -e 'display dialog "XCircuit needs XQuartz. Install it from https://www.xquartz.org" buttons {"OK"}' >/dev/null 2>&1; exit 1; fi
+fi
 exec "$MACOS/wish" "$XCIRCUIT_LIB_DIR/tkcon.tcl" -eval "source $XCIRCUIT_LIB_DIR/console.tcl" \
   -slave "package require Tk; set argv [list]; set argc 0; source $XCIRCUIT_LIB_DIR/xcircuit.tcl; catch {raise .xcircuit; focus -force .xcircuit}"
