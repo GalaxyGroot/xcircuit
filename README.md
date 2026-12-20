@@ -3,6 +3,12 @@
 XCircuit 3.10.46 (schematic capture) with a modified Tcl/Tk GUI, packaged for
 Windows, Linux and macOS by GitHub Actions. Version 3.11 rev 01.
 
+## Acknowledgements
+
+This project is based on [XCircuit](https://github.com/RTimothyEdwards/XCircuit) by
+Tim Edwards (the previous/upstream version, 3.10.46). Many thanks to Tim Edwards for
+creating and maintaining XCircuit over the years.
+
 ## Layout
 
 - `src/` - stock XCircuit 3.10.46 C source (upstream, unmodified).
