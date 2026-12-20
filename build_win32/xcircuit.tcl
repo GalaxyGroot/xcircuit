@@ -38,6 +38,16 @@ load ${tcllibdir}/xcircuit$libext
 
 package require Xcircuit
 
+# Loading the library resets these two variables to the directories compiled into
+# it (a build-time path that does not exist on other machines).  Point them back
+# at the folder this script lives in, so scripts and libraries are found anywhere.
+set XCIRCUIT_SRC_DIR $path
+if {[info exists env(XCIRCUIT_LIB_DIR)]} {
+   set XCIRCUIT_LIB_DIR $env(XCIRCUIT_LIB_DIR)
+} else {
+   set XCIRCUIT_LIB_DIR $path
+}
+
 # It is important to make sure no magic commands overlap with Tcl built-in
 # commands, because otherwise the namespace import will fail.
 

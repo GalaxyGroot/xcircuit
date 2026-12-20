@@ -5,6 +5,7 @@ rem press % in the drawing window (or Options > Tcl console) to bring it back.
 set "XC_HOME=%~dp0"
 set "XCIRCUIT_LIB_DIR=%XC_HOME:\=/%"
 if "%XCIRCUIT_LIB_DIR:~-1%"=="/" set "XCIRCUIT_LIB_DIR=%XCIRCUIT_LIB_DIR:~0,-1%"
+set "XCIRCUIT_SRC_DIR=%XCIRCUIT_LIB_DIR%"
 set "TCL_LIBRARY=%XC_HOME%tcltk\lib\tcl8.6"
 set "TK_LIBRARY=%XC_HOME%tcltk\lib\tk8.6"
 set TKCON=1

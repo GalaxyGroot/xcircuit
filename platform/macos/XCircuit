@@ -5,7 +5,8 @@ RES=$MACOS/../Resources
 XCIRCUIT_LIB_DIR=$RES/xcircuit
 TCL_LIBRARY=$RES/tcltk/lib/tcl8.6
 TK_LIBRARY=$RES/tcltk/lib/tk8.6
-export XCIRCUIT_LIB_DIR TCL_LIBRARY TK_LIBRARY
+XCIRCUIT_SRC_DIR=$XCIRCUIT_LIB_DIR
+export XCIRCUIT_LIB_DIR XCIRCUIT_SRC_DIR TCL_LIBRARY TK_LIBRARY
 # XCircuit is an X11 program: start XQuartz if it is installed and not yet running
 if [ -z "$DISPLAY" ]; then
   if [ -d /Applications/Utilities/XQuartz.app ] || [ -d /opt/X11 ]; then open -a XQuartz; sleep 3; DISPLAY=:0; export DISPLAY
