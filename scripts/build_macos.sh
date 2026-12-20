@@ -1,6 +1,6 @@
 #!/bin/bash
 # Build XCircuit.app (experimental).  Runs on a macOS machine with Homebrew:
-#   brew install tcl-tk@8 autoconf
+#   brew install tcl-tk@8 autoconf libx11 libxt libxpm xorgproto
 # Usage: scripts/build_macos.sh <version>   -> dist/XCircuit-<ver>-macos-<arch>.zip
 set -e
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
@@ -11,8 +11,9 @@ W=$ROOT/_work/macos
 rm -rf "$W"; mkdir -p "$W/src" "$ROOT/dist"
 cp -r "$ROOT/src/." "$W/src/"
 cd "$W/src"
-export CPPFLAGS="-I$TK/include -I$TK/include/tcl-tk"
-export LDFLAGS="-L$TK/lib"
+BREW=$(brew --prefix)
+export CPPFLAGS="-I$TK/include -I$TK/include/tcl-tk -I$BREW/include"
+export LDFLAGS="-L$TK/lib -L$BREW/lib"
 chmod +x configure config.guess config.sub install-sh mkinstalldirs missing depcomp 2>/dev/null || true
 ./configure --with-tcl="$TK/lib" --with-tk="$TK/lib" --with-tclincls="$TK/include" --with-tkincls="$TK/include"
 make tcl
