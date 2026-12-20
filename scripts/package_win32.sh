@@ -8,6 +8,7 @@ S=$ROOT/_work/pkg/XCircuit-win32
 rm -rf "$ROOT/_work/pkg"; mkdir -p "$S" "$ROOT/dist"
 cp -r "$ROOT/build_win32/." "$S/"
 [ -n "$DLL" ] && [ -f "$DLL" ] && cp "$DLL" "$S/xcircuit.dll"
+echo "$VER" > "$S/version.txt"   # release tag version, shown in the welcome message
 cd "$ROOT/_work/pkg"
 rm -f "$ROOT/dist/XCircuit-$VER-win32.zip"
 if command -v zip >/dev/null; then zip -qr "$ROOT/dist/XCircuit-$VER-win32.zip" XCircuit-win32

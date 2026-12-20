@@ -1,4 +1,4 @@
-XCircuit 3.11 rev 01 (based on 3.10.46) -- Windows 32-bit build (runs on 64-bit Windows).
+XCircuit 3.11 (based on 3.10.46; the revision is the release tag, see version.txt) -- Windows 32-bit build (runs on 64-bit Windows).
 MinGW-w64 i686 GCC 16.2 + Tcl/Tk 8.6.18 (i686, bundled in tcltk\).
 
 Run:      xcircuit.bat

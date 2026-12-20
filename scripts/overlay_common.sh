@@ -7,4 +7,5 @@ overlay_shared() {
   ( cd "$ROOT/build_win32" && tar cf - \
       --exclude=tcltk --exclude=xcircuit.dll --exclude=xcircuit.bat \
       --exclude=README_win32.txt --exclude='*.bak' . ) | ( cd "$dest" && tar xf - )
+  echo "$VER" > "$dest/version.txt"   # release tag version, shown in the welcome message
 }

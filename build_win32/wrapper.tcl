@@ -13,11 +13,21 @@
 
 proc xcircuit::new_window { name } {
 
-  global XCIRCUIT_VERSION XCIRCUIT_REVISION XCOps XCWinOps tcl_platform
+  global XCIRCUIT_VERSION XCIRCUIT_REVISION XCIRCUIT_SRC_DIR XCOps XCWinOps tcl_platform
 
   # Release shown to the user (the DLL still reports its compiled-in 3.10.46)
+  # Version shown in the welcome message: read from version.txt (the release build
+  # writes the tag there, e.g. v3.11.04 -> "3.11" rev "04").
   set XCIRCUIT_VERSION 3.11
-  set XCIRCUIT_REVISION 01
+  set XCIRCUIT_REVISION dev
+  if {![catch {open [file join $XCIRCUIT_SRC_DIR version.txt]} vf]} {
+    set vv [string trim [read $vf]]
+    close $vf
+    if {[regexp {^(\d+\.\d+)[.-](.+)$} $vv -> vmaj vrev]} {
+      set XCIRCUIT_VERSION $vmaj
+      set XCIRCUIT_REVISION $vrev
+    }
+  }
 
   toplevel $name
   wm title $name XCircuit
