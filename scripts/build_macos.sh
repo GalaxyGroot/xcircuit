@@ -33,10 +33,13 @@ sed -i.orig 's/^typedef void \*  *caddr_t;/#ifndef __APPLE__\ntypedef void * cad
 grep -n -B1 -A1 "caddr_t" xcircuit.h | head -6
 chmod +x configure config.guess config.sub install-sh mkinstalldirs missing depcomp 2>/dev/null || true
 export CPPFLAGS="-I$P/include -I$BREW/include"
+# Apple clang turns old-C idioms into hard errors; this code base predates that
+export CFLAGS="-g -O1 -w -Wno-implicit-function-declaration -Wno-int-conversion -Wno-incompatible-pointer-types -Wno-incompatible-function-pointer-types"
 export LDFLAGS="-L$P/lib -L$BREW/lib"
 ./configure --with-tcl="$P/lib" --with-tk="$P/lib" --with-tclincls="$P/include" --with-tkincls="$P/include" \
     --x-includes="$BREW/include" --x-libraries="$BREW/lib"
-make tcl
+set -o pipefail
+make tcl 2>&1 | tee "$W/make.log" || { echo "=== compile errors:"; grep -n -A3 "error:" "$W/make.log" | head -60; exit 1; }
 SO=$(find . \( -name xcircuit.so -o -name xcircuit.dylib \) -path '*lib/tcl*' | head -1)
 [ -n "$SO" ] || { echo "xcircuit library not built"; exit 1; }
 
