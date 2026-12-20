@@ -35,18 +35,19 @@ fi
 missing_libs() { ldd "$HERE/xcircuit.so" 2>/dev/null | awk '/not found/ {print $1}'; }
 have_wish() { command -v wish8.6 >/dev/null 2>&1 || command -v wish >/dev/null 2>&1; }
 say "[2/4] Checking for Tk 8.6 and the libraries XCircuit needs"
+EXTRA=0; [ -f "$HERE/CAIRO" ] && EXTRA=1   # the -cairo package also needs Cairo + fontconfig
 MISSING=$(missing_libs)
 if [ -n "$MISSING" ] || ! have_wish; then
   [ -n "$MISSING" ] && say "  missing libraries: $(echo $MISSING)"
   have_wish || say "  missing: wish (Tk 8.6)"
   if command -v apt-get >/dev/null 2>&1; then
-    PM="apt-get install -y tk8.6 libx11-6"
+    PM="apt-get install -y tk8.6 libx11-6"; [ $EXTRA = 1 ] && PM="$PM libcairo2 libfontconfig1"
   elif command -v dnf >/dev/null 2>&1; then
-    PM="dnf install -y tk libX11"
+    PM="dnf install -y tk libX11"; [ $EXTRA = 1 ] && PM="$PM cairo fontconfig"
   elif command -v pacman >/dev/null 2>&1; then
-    PM="pacman -S --needed --noconfirm tk libx11"
+    PM="pacman -S --needed --noconfirm tk libx11"; [ $EXTRA = 1 ] && PM="$PM cairo fontconfig"
   elif command -v zypper >/dev/null 2>&1; then
-    PM="zypper install -y tk libX11-6"
+    PM="zypper install -y tk libX11-6"; [ $EXTRA = 1 ] && PM="$PM cairo fontconfig"
   else
     say "  Unknown package manager. Please install Tk 8.6, Cairo, fontconfig and libX11 yourself."
     exit 1

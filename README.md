@@ -51,6 +51,7 @@ application menu and starts it.
 #    x86_64  -> XCircuit-<version>-linux-x86_64.tar.gz (Intel/AMD PCs)
 #    aarch64 -> XCircuit-<version>-linux-aarch64.tar.gz (ARM: Raspberry Pi, VMs on Apple Silicon)
 uname -m
+#    (smooth-line "Cairo" version: add -cairo before .tar.gz and to the folder name, see below)
 
 # 2. Extract it
 tar xzf XCircuit-3.11.02-linux-$(uname -m).tar.gz
@@ -64,6 +65,12 @@ xcircuit                  # or ./xcircuit in this folder
 ./xcircuit -noconsole     # without the Tcl console
 ./xcircuit myschematic.ps # open a drawing
 ```
+
+**Two Linux versions.** The default package draws with plain X11: it is the fastest on
+virtual machines and Raspberry Pi and needs only Tk 8.6. A second package with `-cairo`
+in its name (`XCircuit-<version>-linux-<cpu>-cairo.tar.gz`, folder
+`xcircuit-<version>-linux-cairo`) draws with Cairo for smoother, anti-aliased lines and
+also needs `libcairo2` and `libfontconfig1` (`runme.sh` installs them for you).
 
 `./runme.sh --help` lists the options (`--setup-only`, `--no-menu`, `-y`). To install the
 packages yourself instead: `sudo apt install tk8.6` (Debian, Ubuntu),

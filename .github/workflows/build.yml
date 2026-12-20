@@ -50,8 +50,10 @@ jobs:
     strategy:
       matrix:
         include:
-          - {os: ubuntu-22.04,     arch: x86_64,  experimental: false}
-          - {os: ubuntu-22.04-arm, arch: aarch64, experimental: true}
+          - {os: ubuntu-22.04,     arch: x86_64,  variant: plain, experimental: false}
+          - {os: ubuntu-22.04-arm, arch: aarch64, variant: plain, experimental: true}
+          - {os: ubuntu-22.04,     arch: x86_64,  variant: cairo, experimental: true}
+          - {os: ubuntu-22.04-arm, arch: aarch64, variant: cairo, experimental: true}
     runs-on: ${{ matrix.os }}
     continue-on-error: ${{ matrix.experimental }}
     steps:
@@ -59,16 +61,16 @@ jobs:
       - name: Dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential tcl8.6-dev tk8.6-dev libx11-dev libxt-dev libxpm-dev zlib1g-dev
+          sudo apt-get install -y build-essential tcl8.6-dev tk8.6-dev libx11-dev libxt-dev libxpm-dev zlib1g-dev libcairo2-dev libfontconfig1-dev
       - name: Version
         id: v
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V=${GITHUB_REF#refs/tags/v}; else V=$VERSION_FALLBACK-${GITHUB_SHA::7}; fi
           echo "ver=$V" >> "$GITHUB_OUTPUT"
-      - run: bash scripts/build_linux.sh "${{ steps.v.outputs.ver }}"
+      - run: bash scripts/build_linux.sh "${{ steps.v.outputs.ver }}" ${{ matrix.variant }}
       - uses: actions/upload-artifact@v4
         with:
-          name: linux-${{ matrix.arch }}
+          name: linux-${{ matrix.arch }}-${{ matrix.variant }}
           path: dist/*.tar.gz
 
   macos:
