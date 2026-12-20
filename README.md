@@ -14,27 +14,85 @@ This project is based on [XCircuit](https://github.com/RTimothyEdwards/XCircuit)
 Tim Edwards (the previous/upstream version, 3.10.46). Many thanks to Tim Edwards for
 creating and maintaining XCircuit over the years.
 
-## Layout
-
-- `src/` - stock XCircuit 3.10.46 C source (upstream, unmodified).
-- `build_win32/` - runnable Windows tree: modified Tcl scripts, libraries, fonts,
-  pixmaps, bundled Tcl/Tk 8.6, and a prebuilt `xcircuit.dll` (fallback). The Tcl
-  scripts, libraries and key bindings here are shared by all three platforms.
-- `platform/linux`, `platform/macos` - launchers and the macOS `Info.plist`.
-- `scripts/` - everything CI runs (nothing outside this repo is used):
-  `build_win32_dll.sh` + `patch_xc.py`, `package_win32.sh`, `build_linux.sh`,
-  `build_macos.sh`, `overlay_common.sh`.
-- `tools/icons/make_icons.py` - regenerates the toolbar PNGs.
-- `.github/workflows/build.yml` - the CI workflow.
-
 ## Downloads
 
-Push a tag such as `v3.11.01` and the workflow attaches these to a GitHub Release
-(other pushes and pull requests only upload them as workflow artifacts):
+Get the latest build for your system from the
+[Releases page](https://github.com/GalaxyGroot/xcircuit/releases). Each release
+has one file per platform, named `XCircuit-<version>-<platform>`. Pick your system below.
 
-- `XCircuit-<ver>-win32.zip` - unzip and run `xcircuit.bat` (32-bit, runs on 64-bit Windows).
-- `XCircuit-<ver>-linux-x86_64.tar.gz` - extract and run `./xcircuit`; needs Tk 8.6
-  (`apt install tk8.6`).
-- `XCircuit-<ver>-macos-arm64.zip` - **experimental**. An X11 app: install
-  [XQuartz](https://www.xquartz.org) first. The app bundle is ad-hoc signed, not
-  notarized: right-click, Open the first time.
+### Windows
+
+Works on 64-bit Windows 10 and 11 (it is a 32-bit program). Tcl/Tk is included, so
+nothing else needs to be installed.
+
+```powershell
+# 1. Download XCircuit-<version>-win32.zip, then unzip it, for example:
+Expand-Archive XCircuit-3.11.02-win32.zip -DestinationPath C:\Tools
+
+# 2. Start XCircuit (opens with the Tcl console)
+C:\Tools\XCircuit-win32\xcircuit.bat
+
+# Optional: start without the console, or open a drawing
+C:\Tools\XCircuit-win32\xcircuit.bat -noconsole
+C:\Tools\XCircuit-win32\xcircuit.bat myschematic.ps
+```
+
+You can also unzip with Explorer and double-click `xcircuit.bat`. Closing the console
+window only hides it; press `%` in the drawing window to bring it back.
+
+### Linux
+
+Needs Tk 8.6 and an X11 (or XWayland) desktop session.
+
+```bash
+# 1. Install Tk 8.6 (pick your distribution)
+sudo apt install tk8.6            # Debian, Ubuntu
+sudo dnf install tk               # Fedora
+sudo pacman -S tk                 # Arch
+
+# 2. Download XCircuit-<version>-linux-x86_64.tar.gz, then extract it
+tar xzf XCircuit-3.11.02-linux-x86_64.tar.gz
+
+# 3. Start XCircuit
+cd xcircuit-3.11.02-linux
+./xcircuit
+
+# Optional: start without the console, or open a drawing
+./xcircuit -noconsole
+./xcircuit myschematic.ps
+```
+
+### macOS (experimental)
+
+XCircuit is an X11 program, so macOS needs [XQuartz](https://www.xquartz.org).
+Apple Silicon (arm64) build; the app is not notarized.
+
+```bash
+# 1. Install XQuartz once (log out and back in afterwards)
+brew install --cask xquartz
+
+# 2. Download XCircuit-<version>-macos-arm64.zip, then unzip it
+unzip XCircuit-3.11.02-macos-arm64.zip
+
+# 3. Allow the unsigned app to run (clears the download quarantine flag)
+xattr -dr com.apple.quarantine XCircuit.app
+
+# 4. Start XCircuit (or double-click XCircuit.app in Finder)
+open XCircuit.app
+```
+
+If macOS still refuses to open it, right-click `XCircuit.app`, choose Open, then confirm.
+
+## File structure
+
+| Path | What it is |
+|---|---|
+| `src/` | Stock XCircuit 3.10.46 C source (upstream, unmodified) |
+| `build_win32/` | Runnable tree: modified Tcl scripts, libraries, fonts, pixmaps, bundled Tcl/Tk 8.6 and a prebuilt `xcircuit.dll`. The Tcl scripts, libraries and key bindings are shared by all three platforms |
+| `build_win32/fonts/` | Vector fonts (stock fonts plus 20 extra fonts) and their licenses |
+| `platform/linux/` | Linux launcher (`xcircuit`) |
+| `platform/macos/` | macOS app launcher and `Info.plist` |
+| `scripts/` | Everything the CI build runs: `build_win32_dll.sh`, `patch_xc.py`, `package_win32.sh`, `build_linux.sh`, `build_macos.sh`, `overlay_common.sh` |
+| `tools/fonts/ttf2xcfont.py` | Converts TrueType fonts to XCircuit fonts |
+| `tools/icons/make_icons.py` | Regenerates the toolbar PNG icons |
+| `.github/workflows/build.yml` | GitHub Actions workflow: builds all three packages, and publishes a release when a `v*` tag is pushed |
