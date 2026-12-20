@@ -42,28 +42,32 @@ window only hides it; press `%` in the drawing window to bring it back.
 
 ### Linux
 
-Needs Tk 8.6, Cairo and an X11 (or XWayland) desktop session.
+Needs an X11 (or XWayland) desktop session. The package includes `runme.sh`, which
+installs what is missing (Tk 8.6 and a few libraries), adds XCircuit to your
+application menu and starts it.
 
 ```bash
-# 1. Install Tk 8.6 and Cairo (pick your distribution)
-sudo apt install tk8.6 libcairo2   # Debian, Ubuntu
-sudo dnf install tk cairo          # Fedora
-sudo pacman -S tk cairo            # Arch
-
-# 2. Check your CPU type, then download the matching file:
+# 1. Check your CPU type, then download the matching file:
 #    x86_64  -> XCircuit-<version>-linux-x86_64.tar.gz (Intel/AMD PCs)
 #    aarch64 -> XCircuit-<version>-linux-aarch64.tar.gz (ARM: Raspberry Pi, VMs on Apple Silicon)
 uname -m
+
+# 2. Extract it
 tar xzf XCircuit-3.11.02-linux-$(uname -m).tar.gz
-
-# 3. Start XCircuit
 cd xcircuit-3.11.02-linux
-./xcircuit
 
-# Optional: start without the console, or open a drawing
-./xcircuit -noconsole
-./xcircuit myschematic.ps
+# 3. Set up and start (asks before installing packages with sudo)
+./runme.sh
+
+# Later, start it from the application menu, or:
+xcircuit                  # or ./xcircuit in this folder
+./xcircuit -noconsole     # without the Tcl console
+./xcircuit myschematic.ps # open a drawing
 ```
+
+`./runme.sh --help` lists the options (`--setup-only`, `--no-menu`, `-y`). To install the
+packages yourself instead: `sudo apt install tk8.6 libcairo2` (Debian, Ubuntu),
+`sudo dnf install tk cairo` (Fedora) or `sudo pacman -S tk cairo` (Arch).
 
 ### macOS (experimental)
 
