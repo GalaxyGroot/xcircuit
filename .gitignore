@@ -1,2 +1,4 @@
 _work/
 dist/
+__pycache__/
+*.pyc
