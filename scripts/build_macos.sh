@@ -29,7 +29,7 @@ echo "=== XCircuit"
 cp -r "$ROOT/src/." "$W/src/"
 cd "$W/src"
 # scratch copy only: macOS's SDK already defines caddr_t as char *
-sed -i.orig 's/^typedef void \*  *caddr_t;/#ifndef __APPLE__\ntypedef void * caddr_t;\n#endif/' xcircuit.h
+perl -pi -e 's/^typedef void \*\s*caddr_t;/#ifndef __APPLE__\ntypedef void * caddr_t;\n#endif/' xcircuit.h
 grep -n -B1 -A1 "caddr_t" xcircuit.h | head -6
 chmod +x configure config.guess config.sub install-sh mkinstalldirs missing depcomp 2>/dev/null || true
 export CPPFLAGS="-I$P/include -I$BREW/include"
@@ -39,7 +39,7 @@ export LDFLAGS="-L$P/lib -L$BREW/lib"
 ./configure --with-tcl="$P/lib" --with-tk="$P/lib" --with-tclincls="$P/include" --with-tkincls="$P/include" \
     --x-includes="$BREW/include" --x-libraries="$BREW/lib"
 set -o pipefail
-make tcl 2>&1 | tee "$W/make.log" || { echo "=== compile errors:"; grep -n -A3 "error:" "$W/make.log" | head -60; exit 1; }
+make tcl CFLAGS="$CFLAGS" 2>&1 | tee "$W/make.log" || { echo "=== compile errors:"; grep -n -A3 "error:" "$W/make.log" | head -60; exit 1; }
 SO=$(find . \( -name xcircuit.so -o -name xcircuit.dylib \) -path '*lib/tcl*' | head -1)
 [ -n "$SO" ] || { echo "xcircuit library not built"; exit 1; }
 
