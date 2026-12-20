@@ -59,7 +59,7 @@ jobs:
       - name: Dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential tcl8.6-dev tk8.6-dev libx11-dev libxt-dev libxpm-dev zlib1g-dev libcairo2-dev
+          sudo apt-get install -y build-essential tcl8.6-dev tk8.6-dev libx11-dev libxt-dev libxpm-dev zlib1g-dev
       - name: Version
         id: v
         run: |

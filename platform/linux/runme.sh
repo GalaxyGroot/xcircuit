@@ -40,13 +40,13 @@ if [ -n "$MISSING" ] || ! have_wish; then
   [ -n "$MISSING" ] && say "  missing libraries: $(echo $MISSING)"
   have_wish || say "  missing: wish (Tk 8.6)"
   if command -v apt-get >/dev/null 2>&1; then
-    PM="apt-get install -y tk8.6 libcairo2 libfontconfig1 libx11-6"
+    PM="apt-get install -y tk8.6 libx11-6"
   elif command -v dnf >/dev/null 2>&1; then
-    PM="dnf install -y tk cairo fontconfig libX11"
+    PM="dnf install -y tk libX11"
   elif command -v pacman >/dev/null 2>&1; then
-    PM="pacman -S --needed --noconfirm tk cairo fontconfig libx11"
+    PM="pacman -S --needed --noconfirm tk libx11"
   elif command -v zypper >/dev/null 2>&1; then
-    PM="zypper install -y tk cairo fontconfig libX11-6"
+    PM="zypper install -y tk libX11-6"
   else
     say "  Unknown package manager. Please install Tk 8.6, Cairo, fontconfig and libX11 yourself."
     exit 1

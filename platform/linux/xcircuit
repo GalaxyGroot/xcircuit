@@ -17,9 +17,9 @@ if command -v ldd >/dev/null 2>&1; then
   MISSING=$(ldd "$XC_HOME/xcircuit.so" 2>/dev/null | awk '/not found/ {print $1}')
   if [ -n "$MISSING" ]; then
     echo "xcircuit: missing libraries: $(echo $MISSING)" >&2
-    echo "  Debian/Ubuntu: sudo apt install tk8.6 libcairo2 libfontconfig1 libx11-6" >&2
-    echo "  Fedora:        sudo dnf install tk cairo fontconfig libX11" >&2
-    echo "  Arch:          sudo pacman -S tk cairo fontconfig libx11" >&2
+    echo "  Debian/Ubuntu: sudo apt install tk8.6 libx11-6" >&2
+    echo "  Fedora:        sudo dnf install tk libX11" >&2
+    echo "  Arch:          sudo pacman -S tk libx11" >&2
     exit 1
   fi
 fi

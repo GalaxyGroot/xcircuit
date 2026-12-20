@@ -43,7 +43,7 @@ window only hides it; press `%` in the drawing window to bring it back.
 ### Linux
 
 Needs an X11 (or XWayland) desktop session. The package includes `runme.sh`, which
-installs what is missing (Tk 8.6 and a few libraries), adds XCircuit to your
+installs what is missing (Tk 8.6), adds XCircuit to your
 application menu and starts it.
 
 ```bash
@@ -66,8 +66,8 @@ xcircuit                  # or ./xcircuit in this folder
 ```
 
 `./runme.sh --help` lists the options (`--setup-only`, `--no-menu`, `-y`). To install the
-packages yourself instead: `sudo apt install tk8.6 libcairo2` (Debian, Ubuntu),
-`sudo dnf install tk cairo` (Fedora) or `sudo pacman -S tk cairo` (Arch).
+packages yourself instead: `sudo apt install tk8.6` (Debian, Ubuntu),
+`sudo dnf install tk` (Fedora) or `sudo pacman -S tk` (Arch).
 
 ### macOS (experimental)
 

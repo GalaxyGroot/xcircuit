@@ -146,7 +146,10 @@ proc xcircuit::new_window { name } {
   # the redraw that rebuilds the pixmap.
   # XCOps(resizefix) is set at the end of xcircuit.tcl: refresh before the C
   # window data exists (startup) dereferences a NULL areawin and crashes.
-  bind $drawing <Configure> {if {[info exists XCOps(resizefix)]} {catch {refresh}}}
+  # Windows only: Linux/macOS already redraw on resize, and doing it twice is slow.
+  if {$tcl_platform(platform) eq "windows"} {
+    bind $drawing <Configure> {if {[info exists XCOps(resizefix)]} {catch {refresh}}}
+  }
 
   # Here are some extra key functions that come with the TCL wrapper
 
