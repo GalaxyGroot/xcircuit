@@ -96,4 +96,6 @@ jobs:
           merge-multiple: true
       - uses: softprops/action-gh-release@v2
         with:
+          name: XCircuit ${{ github.ref_name }}
+          prerelease: ${{ contains(github.ref_name, 'beta') }}
           files: dist/*
