@@ -13,6 +13,7 @@ cp -r "$ROOT/src/." "$W/src/"
 cd "$W/src"
 export CPPFLAGS="-I$TK/include -I$TK/include/tcl-tk"
 export LDFLAGS="-L$TK/lib"
+chmod +x configure config.guess config.sub install-sh mkinstalldirs missing depcomp 2>/dev/null || true
 ./configure --with-tcl="$TK/lib" --with-tk="$TK/lib" --with-tclincls="$TK/include" --with-tkincls="$TK/include"
 make tcl
 SO=$(find . \( -name xcircuit.so -o -name xcircuit.dylib \) -path '*lib/tcl*' | head -1)

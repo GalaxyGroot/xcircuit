@@ -9,6 +9,7 @@ W=$ROOT/_work/linux
 rm -rf "$W"; mkdir -p "$W" "$ROOT/dist"
 mkdir -p "$W/src"; cp -r "$ROOT/src/." "$W/src/"
 cd "$W/src"
+chmod +x configure config.guess config.sub install-sh mkinstalldirs missing depcomp 2>/dev/null || true
 ./configure --with-tcl=/usr/lib/tcl8.6 --with-tk=/usr/lib/tk8.6
 make tcl
 SO=$(find . -name xcircuit.so -path '*lib/tcl*' | head -1)
