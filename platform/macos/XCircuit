@@ -1,0 +1,10 @@
+#!/bin/sh
+# App launcher (Contents/MacOS/XCircuit): runs the bundled Tcl/Tk with XCircuit.
+MACOS=$(cd "$(dirname "$0")" && pwd)
+RES=$MACOS/../Resources
+XCIRCUIT_LIB_DIR=$RES/xcircuit
+TCL_LIBRARY=$RES/tcltk/lib/tcl8.6
+TK_LIBRARY=$RES/tcltk/lib/tk8.6
+export XCIRCUIT_LIB_DIR TCL_LIBRARY TK_LIBRARY
+exec "$MACOS/wish" "$XCIRCUIT_LIB_DIR/tkcon.tcl" -eval "source $XCIRCUIT_LIB_DIR/console.tcl" \
+  -slave "package require Tk; set argv [list]; set argc 0; source $XCIRCUIT_LIB_DIR/xcircuit.tcl; catch {raise .xcircuit; focus -force .xcircuit}"

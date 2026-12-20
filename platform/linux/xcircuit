@@ -1,0 +1,16 @@
+#!/bin/sh
+# Launch XCircuit inside the tkcon Tcl console (add -noconsole to skip it).
+# Needs Tcl/Tk 8.6 installed (Debian/Ubuntu: apt install tk8.6; Fedora: dnf install tk).
+XC_HOME=$(dirname "$(readlink -f "$0")")
+XCIRCUIT_LIB_DIR=$XC_HOME
+export XCIRCUIT_LIB_DIR
+WISH=${XCIRCUIT_WISH:-$(command -v wish8.6 || command -v wish)}
+[ -n "$WISH" ] || { echo "xcircuit: wish (Tk 8.6) not found" >&2; exit 1; }
+CON=1
+for a in "$@"; do case $a in -noc*) CON=0;; esac; done
+if [ $CON = 1 ]; then
+  exec "$WISH" "$XC_HOME/tkcon.tcl" -eval "source $XC_HOME/console.tcl" \
+    -slave "package require Tk; set argv [list $*]; set argc [llength \$argv]; source $XC_HOME/xcircuit.tcl; catch {raise .xcircuit; focus -force .xcircuit}"
+else
+  exec "$WISH" "$XC_HOME/xcircuit_start.tcl" "$@"
+fi

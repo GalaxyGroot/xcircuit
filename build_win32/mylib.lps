@@ -1,0 +1,93 @@
+%! PostScript set of library objects for XCircuit
+%  Version: 3.8
+%  Library name is: mylib
+%
+
+% Depend photodiode Diode
+% Depend _opamp opamp
+% Depend comparator opamp
+
+% XCircuitLib library objects
+/Diode {
+<</idx (?) >> begingate
+248 1.00 -18 -16 0 16 18 -16 3 polygon
+1 1.00 0 -48 0 -16 2 polygon
+1 1.00 0 48 0 16 2 polygon
+1 1.00 -18 16 18 16 2 polygon
+1.000 0.000 0.000 scb
+(1) {/Times-Roman cf} 2 9 0 1.00 0 48 pinlabel
+(2) {/Times-Roman cf} 2 13 0 1.00 0 -48 pinlabel
+0.180 0.545 0.341 scb
+mark idx (pcb:D) {/Times-Roman cf} ctmk 20 0 1.00 -64 -144 infolabel
+mark ( %p2 %p1 diode) idx (spice:D) {/Times-Roman cf} ctmk 4 0 1.00 -64 -192 
+infolabel
+endgate
+} def
+
+/photodiode {
+begingate
+1.00 0 16 0 Diode
+1 1.00 -48 48 -16 16 -16 32 3 polygon
+1 1.00 -16 16 -32 16 2 polygon
+1 1.00 -48 16 -16 -16 -16 0 -16 -16 4 polygon
+1 1.00 -16 -16 -32 -16 2 polygon
+endgate
+} def
+
+/noise {
+begingate
+1 1.00 0 0 35 0.00 360.00 xcarc
+1 1.00 -16 0 16 0 2 polygon
+1 1.00 0 16 0 -16 0 -16 3 polygon
+1 1.00 16 -16 -16 16 2 polygon
+1 1.00 -16 -16 16 16 2 polygon
+1 1.00 0 -32 0 -64 2 polygon
+1 1.00 0 32 0 64 2 polygon
+endgate
+} def
+
+/oscillator {
+begingate
+1 1.00 0 0 50 0.00 360.00 xcarc
+1 1.00 -16 0 16 0.00 180.00 xcarc
+1 1.00 16 0 16 180.00 360.00 xcarc
+1 1.00 -48 0 -80 0 2 polygon
+1 1.00 48 0 80 0 2 polygon
+endgate
+} def
+
+/opamp {
+begingate
+0 1.00 -80 -80 -80 80 80 0 3 polygon
+(-) {/Symbol cf} 2 5 0 1.00 -61 50 label
+(+) {/Symbol cf} 2 5 0 1.00 -61 -46 label
+1.000 0.000 0.000 scb
+(in.m) {/Times-Roman cf} 2 7 0 1.00 -80 48 pinlabel
+(in.p) {/Times-Roman cf} 2 7 0 1.00 -80 -48 pinlabel
+(out) {/Times-Roman cf} 2 4 0 1.00 80 0 pinlabel
+endgate
+} def
+
+/_opamp {
+begingate
+1.00 0 0 0 opamp
+1 1.00 -80 48 -112 48 2 polygon
+1 1.00 -80 -48 -112 -48 2 polygon
+1 1.00 80 0 112 0 2 polygon
+(K) {/Helvetica cf} 2 16 0 1.00 -48 -16 label
+endgate
+} def
+
+/comparator {
+begingate
+1.00 0 0 0 opamp
+1 1.00 -80 48 -112 48 2 polygon
+1 1.00 -80 -48 -112 -48 2 polygon
+1 1.00 80 0 112 0 2 polygon
+1 1.00 -64 -32 -48 -32 -48 48 -32 48 4 polygon
+1 1.00 -64 0 -32 16 2 polygon
+endgate
+} def
+
+
+% EndLib

@@ -1,0 +1,6 @@
+*.sh text eol=lf
+platform/linux/xcircuit text eol=lf
+platform/macos/XCircuit text eol=lf
+platform/macos/Info.plist text eol=lf
+*.dll binary
+*.png binary
