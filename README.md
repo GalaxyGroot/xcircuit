@@ -1,7 +1,12 @@
-# xcircuit
+# XCircuit 3.11
 
-XCircuit 3.10.46 (schematic capture) with a modified Tcl/Tk GUI, packaged for
-Windows, Linux and macOS by GitHub Actions. Version 3.11 rev 01.
+A schematic capture and drawing program for circuits and technical figures, with a
+refreshed Tcl/Tk interface. Based on XCircuit 3.10.46 and available as ready-to-run
+downloads for Windows, Linux and macOS.
+
+What's new in this version: a key-bindings help window listing every key function and
+menu command with default shortcuts, a Browse button in the file list window, an updated
+ASICedu symbol library, and PNG toolbar icons.
 
 ## Acknowledgements
 
@@ -32,10 +37,3 @@ Push a tag such as `v3.11.01` and the workflow attaches these to a GitHub Releas
   (`apt install tk8.6`).
 - `XCircuit-<ver>-macos-arm64.zip` - **experimental**. The app bundle is ad-hoc signed,
   not notarized: right-click, Open the first time.
-
-## Status
-
-The workflow has not been run yet. The Windows job rebuilds `xcircuit.dll` from `src/`
-and falls back to the checked-in DLL if that fails. The macOS job is allowed to fail
-(XCircuit draws through Xlib, which Aqua Tk only partly emulates), and a release is
-published once Windows and Linux succeed.
